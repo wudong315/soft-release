@@ -1,12 +1,12 @@
 {
   "app": "文本格式转换器",
-  "version": "2.15",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855332651",
-  "filename": "txtconv_installer_v2.15.exe",
-  "sha256": "1328743866f773728d35e4bf3b1e4a119f32f1fd850973778dc108832f5666c5",
-  "size": 42611470,
-  "notes": "未激活时一次最多转换 3 个文件；激活后不限数量。",
+  "version": "2.16",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856733214",
+  "filename": "txtconv_installer_v2.16.exe",
+  "sha256": "7581f31b643861b40819e25bcbfd19bc2391b72aac330810c8a05043b3d33982",
+  "size": 42702661,
+  "notes": "发布者改为星禾软件；版权、安装说明补齐",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-09"
+  "published": "2026-12-10"
 }
