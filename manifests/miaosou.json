@@ -1,11 +1,11 @@
 {
   "app": "秒搜",
-  "version": "2.7.6",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855120799",
-  "filename": "miaosou_installer_v2.7.6.exe",
-  "sha256": "6d69cf89051b32f87fb4d55c69a9f6b54355a5dfce455c06b4ab23a015f9541a",
-  "size": 16652160,
-  "notes": "授权改为纯离线校验：去掉对 cryptography 的硬依赖，新增 Ed25519 纯 Python 验签兜底，无依赖环境也能验签",
+  "version": "2.7.7",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855196477",
+  "filename": "miaosou_installer_v2.7.7.exe",
+  "sha256": "1cb0e0f34cccea6ede8164832647c8bfbeb1ec2c2d4aa569ae89e0046379db0a",
+  "size": 16652714,
+  "notes": "启动时检查授权：试用用尽才提示激活；离线许可码本地验签",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-09"
