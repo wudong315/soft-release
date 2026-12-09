@@ -1,12 +1,12 @@
 {
   "app": "净卸",
-  "version": "1.1.26",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856011445",
-  "filename": "jingxie_installer_v1.1.26.exe",
-  "sha256": "a5b8c9743ae4b0cc575f3c38b1ebc7498931794402e1e95e2b4976a668937954",
-  "size": 15405678,
-  "notes": "清单拉取超时降到10秒，检查更新最多几十秒必出结果",
+  "version": "1.1.27",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856147655",
+  "filename": "jingxie_installer_v1.1.27.exe",
+  "sha256": "ede4e90a467678b1b46e35eaf0516ca790bdb99051ba458d8425b773a282e01f",
+  "size": 15406998,
+  "notes": "受限模式补漏：卸载后自动扫残留也受拦；试用起点写入注册表，卸载重装不再重置7天",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-09"
+  "published": "2026-12-10"
 }
