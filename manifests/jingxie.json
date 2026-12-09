@@ -1,11 +1,11 @@
 {
   "app": "净卸",
-  "version": "1.1.31",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856258936",
-  "filename": "jingxie_installer_v1.1.31.exe",
-  "sha256": "bd3b63322807fa5e776fa489f35df094d335a8c04fbd305d27c2e08bb629e78f",
-  "size": 15401989,
-  "notes": "删残留不再留 .reg 备份和 manifest.json，启动时自动清掉旧备份目录",
+  "version": "1.1.32",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856285940",
+  "filename": "jingxie_installer_v1.1.32.exe",
+  "sha256": "aa7825a4e3d5f1110f4909c447852881c016f6a995594f12737e380a37ad73e0",
+  "size": 15408388,
+  "notes": "勾选改为绿色对号图标；列表屏蔽净卸自身",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
