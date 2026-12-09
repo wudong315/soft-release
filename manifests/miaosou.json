@@ -1,12 +1,12 @@
 {
   "app": "秒搜",
-  "version": "2.7.8",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855331106",
-  "filename": "miaosou_installer_v2.7.8.exe",
-  "sha256": "cc09c33f25d3fd48ed4469afa616dee3e5904446200478243e2790ae4b3c3020",
-  "size": 16654616,
-  "notes": "未激活时搜索结果最多 100 条、不能继续加载；激活后不限。",
+  "version": "2.7.9",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856726073",
+  "filename": "miaosou_installer_v2.7.9.exe",
+  "sha256": "1e9d396648857d4417678d3c315e5cf1f1fc9355984656a457cb6f5637234af9",
+  "size": 16660194,
+  "notes": "发布者改为星禾软件；版权、安装说明补齐",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-09"
+  "published": "2026-12-10"
 }
