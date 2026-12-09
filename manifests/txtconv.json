@@ -1,11 +1,11 @@
 {
   "app": "文本格式转换器",
   "version": "2.20",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/857498906",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/857526965",
   "filename": "txtconv_installer_v2.20.exe",
-  "sha256": "1681596c1fc2f8b3c2de7fd00a93ee3bc572c57ac765481de704daa8dc61f80a",
-  "size": 42702465,
-  "notes": "新增更新源选择：检查更新旁可选「首选源」「备用源」；默认首选源，首选源沿用GitHub，备用源走国内直连，网络不通可自己换一条重试",
+  "sha256": "cd1a86249e981a3f522d2293cb6537e38153da383346282955a9823a64187b44",
+  "size": 42705372,
+  "notes": "新增更新源选择：检查更新旁可选「首选源」「备用源」，默认首选源，网络不通可自己换源重试",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
