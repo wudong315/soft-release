@@ -1,11 +1,11 @@
 {
   "app": "净卸",
-  "version": "1.1.33",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856340367",
-  "filename": "jingxie_installer_v1.1.33.exe",
-  "sha256": "0442b2dbfb00db24e372f498e63ef03c29b3e7454c4fc03913701c1e6322d57c",
-  "size": 15414118,
-  "notes": "激活码支持叠加续期（同码不重复累加）；卸载过程新增进度窗",
+  "version": "1.1.34",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856394853",
+  "filename": "jingxie_installer_v1.1.34.exe",
+  "sha256": "5e4afff132336076530b90559350c1e5df34144931f90275c63ea52f0081cd00",
+  "size": 15408712,
+  "notes": "发布者改为青禾软件；授权窗与安装说明加 QQ 联系方式；说明补充续期累加与售后",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
