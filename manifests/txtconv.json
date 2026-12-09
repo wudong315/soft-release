@@ -1,11 +1,11 @@
 {
   "app": "文本格式转换器",
-  "version": "2.13",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855122644",
-  "filename": "txtconv_installer_v2.13.exe",
-  "sha256": "4227878f8aba135b2a04b17935f8f1af7fa4df1c03d3b48e43421970d5dff119",
-  "size": 42610362,
-  "notes": "授权改为纯离线校验：去掉对 cryptography 的硬依赖，新增 Ed25519 纯 Python 验签兜底，无依赖环境也能验签",
+  "version": "2.14",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855198327",
+  "filename": "txtconv_installer_v2.14.exe",
+  "sha256": "9fdef5ad4a0f9b692405705223bc74f1a4a4ef91ccd55efa41c47c262b8563c9",
+  "size": 42610836,
+  "notes": "启动时检查授权；离线许可码可在无外网、无第三方库的环境本地验签",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-09"
