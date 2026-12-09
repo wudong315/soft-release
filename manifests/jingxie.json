@@ -1,11 +1,11 @@
 {
   "app": "净卸",
-  "version": "1.1.37",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/857506808",
-  "filename": "jingxie_installer_v1.1.37.exe",
-  "sha256": "c11b5cda1472672194855a4dffefa47c175d949f4602ae48e3e9535bc61ae139",
-  "size": 15417347,
-  "notes": "新增更新源选择：检查更新旁可选「首选源」「备用源」，默认首选源，网络不通可自己换源重试",
+  "version": "1.1.38",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/857559949",
+  "filename": "jingxie_installer_v1.1.38.exe",
+  "sha256": "3776fca0e4ef812321f09adb347213009dc7f72a0dedd2cb060d482cc3c0bc53",
+  "size": 15415065,
+  "notes": "更新源可自己切换：检查更新旁选「首选源」或「备用源」，默认首选源",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
