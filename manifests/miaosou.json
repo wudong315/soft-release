@@ -1,0 +1,12 @@
+{
+  "app": "秒搜",
+  "version": "2.7.5",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/854871024",
+  "filename": "miaosou_installer_v2.7.5.exe",
+  "sha256": "7bf28d91182f30555774aad28f66f7aa449e8d1e25b58c6f121afaacd5ea9417",
+  "size": 16644095,
+  "notes": "新增：选项窗口里可查看版本、检查更新、打开授权；启动时后台静默检查更新",
+  "mandatory": false,
+  "allow_downgrade": false,
+  "published": "2026-12-09"
+}
