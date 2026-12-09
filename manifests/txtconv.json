@@ -1,0 +1,12 @@
+{
+  "app": "文本格式转换器",
+  "version": "2.12",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/854908230",
+  "filename": "txtconv_installer_v2.12.exe",
+  "sha256": "a1d5c4eb47f4919846ca1537df3ad3ee76970074995021e7b340c55357a0e4cf",
+  "size": 42607393,
+  "notes": "新增：底部可查看版本、检查更新、打开授权；启动后后台静默检查更新",
+  "mandatory": false,
+  "allow_downgrade": false,
+  "published": "2026-12-09"
+}
