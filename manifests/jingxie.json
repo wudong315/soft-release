@@ -1,0 +1,11 @@
+{
+  "app": "净卸",
+  "version": "1.1.14",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.14/jingxie_installer_v1.1.14.exe",
+  "sha256": "d125e3f03f0cf8b4f55df0356323a0503efd0898a994f1396bb362b66cfa4b51",
+  "size": 12510554,
+  "notes": "首个接入自动更新与授权界面的版本",
+  "mandatory": false,
+  "allow_downgrade": false,
+  "published": "2026-12-09"
+}
