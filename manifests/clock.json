@@ -1,11 +1,11 @@
 {
   "app": "桌面发光时钟",
-  "version": "1.4.3",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855124704",
-  "filename": "clock_installer_v1.4.3.exe",
-  "sha256": "834d2ba43139d439b47a5f9cd66b74131a07b8b3d88ef05e44aa286277e903b5",
-  "size": 21606586,
-  "notes": "授权改为纯离线校验：去掉对 cryptography 的硬依赖，新增 Ed25519 纯 Python 验签兜底，无依赖环境也能验签",
+  "version": "1.4.4",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855199559",
+  "filename": "clock_installer_v1.4.4.exe",
+  "sha256": "2510d50a55da37337730ce2ac9a8f6c35e0bafa084f414b9d2f2f614d9b22c21",
+  "size": 21607213,
+  "notes": "设置窗口打开时检查授权；离线许可码本地验签",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-09"
