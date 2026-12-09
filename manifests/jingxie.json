@@ -1,11 +1,11 @@
 {
   "app": "净卸",
-  "version": "1.1.21",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855330532",
-  "filename": "jingxie_installer_v1.1.21.exe",
-  "sha256": "f5c9c78e313aeac5468ae55c5cea12a8cdae036b6bab6210c1d2214ca2b29abd",
-  "size": 15405035,
-  "notes": "未激活时「清理残留」需激活后使用；卸载本身照常可用。",
+  "version": "1.1.24",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855933374",
+  "filename": "jingxie_installer_v1.1.24.exe",
+  "sha256": "be778b3c779d110bfada381e3b9e182d5023e69713497220d298d22ab11483df",
+  "size": 15399552,
+  "notes": "一机一码指纹校验；激活码改称与单行输入；安装说明随包；修复 BOM 状态读取",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-09"
