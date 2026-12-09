@@ -1,11 +1,11 @@
 {
   "app": "净卸",
-  "version": "1.1.19",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855119512",
-  "filename": "jingxie_installer_v1.1.19.exe",
-  "sha256": "1f20bd424bf5ff43cc7b8df1d71f8cb7c5f8259e2f2e7a6a8c96214723ad0a09",
-  "size": 15401372,
-  "notes": "授权改为纯离线校验：去掉对 cryptography 的硬依赖，内置 Python 环境（转换器/时钟）也能验签；新增 Ed25519 纯 Python 验签兜底",
+  "version": "1.1.20",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855194878",
+  "filename": "jingxie_installer_v1.1.20.exe",
+  "sha256": "cc59707c5e60d5446860a12cd3e3220c9616f03d73726f3a0fffeffcce9d3f07",
+  "size": 15399353,
+  "notes": "启动时检查授权：试用用尽才提示激活；离线许可码本地验签",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-09"
