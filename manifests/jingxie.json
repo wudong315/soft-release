@@ -1,11 +1,11 @@
 {
   "app": "净卸",
-  "version": "1.1.24",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855933374",
-  "filename": "jingxie_installer_v1.1.24.exe",
-  "sha256": "be778b3c779d110bfada381e3b9e182d5023e69713497220d298d22ab11483df",
-  "size": 15399552,
-  "notes": "一机一码指纹校验；激活码改称与单行输入；安装说明随包；修复 BOM 状态读取",
+  "version": "1.1.25",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855982589",
+  "filename": "jingxie_installer_v1.1.25.exe",
+  "sha256": "5f5ea1053fe113efcc3633c39da5448eebe4250a5ade025c3f64f397101a8c9b",
+  "size": 15401495,
+  "notes": "检查更新：先弹窗再联网，失败会显示具体原因（网络/限流/校验）",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-09"
