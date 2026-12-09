@@ -1,11 +1,11 @@
 {
   "app": "净卸",
-  "version": "1.1.35",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856500740",
-  "filename": "jingxie_installer_v1.1.35.exe",
-  "sha256": "a5fc97bde898ea36f19e4cc1bfb517043a0776314f072fbd14d937dc8efeb733",
-  "size": 15410725,
-  "notes": "发布者统一为星禾软件；说明与授权窗联系文案同步",
+  "version": "1.1.36",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856569428",
+  "filename": "jingxie_installer_v1.1.36.exe",
+  "sha256": "c673dc9d7525e72ad2d8f68ced248e8f512238f01f375ecf2402096a01fc47b5",
+  "size": 15409842,
+  "notes": "版权字段补齐为 © 2026 星禾软件",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
