@@ -1,11 +1,11 @@
 {
   "app": "净卸",
-  "version": "1.1.25",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855982589",
-  "filename": "jingxie_installer_v1.1.25.exe",
-  "sha256": "5f5ea1053fe113efcc3633c39da5448eebe4250a5ade025c3f64f397101a8c9b",
-  "size": 15401495,
-  "notes": "检查更新：先弹窗再联网，失败会显示具体原因（网络/限流/校验）",
+  "version": "1.1.26",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856011445",
+  "filename": "jingxie_installer_v1.1.26.exe",
+  "sha256": "a5b8c9743ae4b0cc575f3c38b1ebc7498931794402e1e95e2b4976a668937954",
+  "size": 15405678,
+  "notes": "清单拉取超时降到10秒，检查更新最多几十秒必出结果",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-09"
