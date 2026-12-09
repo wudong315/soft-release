@@ -1,11 +1,11 @@
 {
   "app": "净卸",
   "version": "1.1.18",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/854820288",
-  "filename": "jingxie_installer_v1.1.17.exe",
-  "sha256": "9362df8a535c5f351e10a1572a44b29dac44b2208efc1901d1940a9627ca209b",
-  "size": 15395615,
-  "notes": "GUI 端到端联调（临时）",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/854830386",
+  "filename": "jingxie_installer_v1.1.18.exe",
+  "sha256": "d3384454c6bc57a37d8929aec3bcd8ed7f5dbbdca63ac2c793fd47a78b504d98",
+  "size": 15401132,
+  "notes": "修复打包缺模块，更新/授权双窗可用",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-09"
