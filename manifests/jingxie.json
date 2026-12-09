@@ -1,11 +1,11 @@
 {
   "app": "净卸",
-  "version": "1.1.20",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855194878",
-  "filename": "jingxie_installer_v1.1.20.exe",
-  "sha256": "cc59707c5e60d5446860a12cd3e3220c9616f03d73726f3a0fffeffcce9d3f07",
-  "size": 15399353,
-  "notes": "启动时检查授权：试用用尽才提示激活；离线许可码本地验签",
+  "version": "1.1.21",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855330532",
+  "filename": "jingxie_installer_v1.1.21.exe",
+  "sha256": "f5c9c78e313aeac5468ae55c5cea12a8cdae036b6bab6210c1d2214ca2b29abd",
+  "size": 15405035,
+  "notes": "未激活时「清理残留」需激活后使用；卸载本身照常可用。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-09"
