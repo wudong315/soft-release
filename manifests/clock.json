@@ -1,12 +1,12 @@
 {
   "app": "桌面发光时钟",
-  "version": "1.4.5",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/855333500",
-  "filename": "clock_installer_v1.4.5.exe",
-  "sha256": "b9a59c422ab72745b5fa86af4d6d98316a54debac75ff0e433329219685ab090",
-  "size": 21608835,
-  "notes": "试用结束后面板进程会提示一次（一天最多一次），看时钟本身不受影响。",
+  "version": "1.4.6",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856738372",
+  "filename": "clock_installer_v1.4.6.exe",
+  "sha256": "62241751fc1d70d958f1a412d09d723a963e41a7e3105a03167f9e4d21320524",
+  "size": 21611024,
+  "notes": "发布者改为星禾软件；版权、安装说明补齐",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-09"
+  "published": "2026-12-10"
 }
