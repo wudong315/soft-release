@@ -1,11 +1,11 @@
 {
   "app": "净卸",
-  "version": "1.1.32",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856285940",
-  "filename": "jingxie_installer_v1.1.32.exe",
-  "sha256": "aa7825a4e3d5f1110f4909c447852881c016f6a995594f12737e380a37ad73e0",
-  "size": 15408388,
-  "notes": "勾选改为绿色对号图标；列表屏蔽净卸自身",
+  "version": "1.1.33",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856340367",
+  "filename": "jingxie_installer_v1.1.33.exe",
+  "sha256": "0442b2dbfb00db24e372f498e63ef03c29b3e7454c4fc03913701c1e6322d57c",
+  "size": 15414118,
+  "notes": "激活码支持叠加续期（同码不重复累加）；卸载过程新增进度窗",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
