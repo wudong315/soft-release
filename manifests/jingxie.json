@@ -1,11 +1,11 @@
 {
   "app": "净卸",
-  "version": "1.1.29",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856197665",
-  "filename": "jingxie_installer_v1.1.29.exe",
-  "sha256": "c5ef3c8680319aa34a094aaab80e9c8ec467c81447e329a6246dc0bae3757beb",
-  "size": 15406176,
-  "notes": "受限卸载完成改用「未激活·功能受限」提示，可直接点是去填激活码",
+  "version": "1.1.30",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856243327",
+  "filename": "jingxie_installer_v1.1.30.exe",
+  "sha256": "9b18600910ed8452899704144b3991634e19a18d233bdc33e861e4a1b19ccd33",
+  "size": 15402779,
+  "notes": "已激活显示剩余天数；残留扫描勾选改为实心方块并默认勾选",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
