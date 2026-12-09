@@ -1,11 +1,11 @@
 {
   "app": "秒搜",
-  "version": "2.7.9",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/856726073",
-  "filename": "miaosou_installer_v2.7.9.exe",
-  "sha256": "1e9d396648857d4417678d3c315e5cf1f1fc9355984656a457cb6f5637234af9",
-  "size": 16660194,
-  "notes": "发布者改为星禾软件；版权、安装说明补齐",
+  "version": "2.7.10",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/857505674",
+  "filename": "miaosou_installer_v2.7.10.exe",
+  "sha256": "9aacafa7c22ac70479b87a13a4e0866a122abb311d395b56c48309e3c8fac91d",
+  "size": 16660856,
+  "notes": "新增更新源选择：检查更新旁可选「首选源」「备用源」，默认首选源，网络不通可自己换源重试",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
