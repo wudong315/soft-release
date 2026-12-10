@@ -1,11 +1,11 @@
 {
   "app": "文本格式转换器",
-  "version": "2.21",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/858764780",
-  "filename": "txtconv_installer_v2.21.exe",
-  "sha256": "91e93448f65db1f728bf377f8dce7b191425feb98e9ab9b7ed71e2c3db2518cb",
-  "size": 42706647,
-  "notes": "未激活时一次只能转换 1 个文件，超过直接拦下并提示；激活后数量、合并、批量、拆页全部放开",
+  "version": "2.23",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/859398208",
+  "filename": "txtconv_installer_v2.23.exe",
+  "sha256": "c08027ce9b088502aeb78bcaa7af68bdfe8338f582122ad5dc31a3a377fae4b3",
+  "size": 42706469,
+  "notes": "换 SWF 配色 + 深色标题栏，修复双击弹两个窗口",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
