@@ -1,11 +1,11 @@
 {
   "app": "桌面发光时钟",
-  "version": "1.4.9",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/858849940",
-  "filename": "clock_installer_v1.4.9.exe",
-  "sha256": "fc2a518092cbda30da5d865f189f0c63e296de85012525e1b391f48bb2f7d9fd",
-  "size": 21615475,
-  "notes": "设置窗换成蓝色带纹理：顶栏与四周画竖向导蓝渐变 + 可见 45° 斜纹（每 14px 一组），页签/下拉/按钮统一深色，标题与版本号直接画在底图上",
+  "version": "1.4.10",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/859401474",
+  "filename": "clock_installer_v1.4.10.exe",
+  "sha256": "ebd9526a9be7b573e5c9f1b1d27046daa7ad19deb26271f28ddd72f627d54636",
+  "size": 21615354,
+  "notes": "设置窗换 SWF 深色皮肤 + 纹理，白标题栏变深",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
