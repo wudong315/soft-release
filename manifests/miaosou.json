@@ -1,11 +1,11 @@
 {
   "app": "秒搜",
-  "version": "2.7.10",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/857505674",
-  "filename": "miaosou_installer_v2.7.10.exe",
-  "sha256": "9aacafa7c22ac70479b87a13a4e0866a122abb311d395b56c48309e3c8fac91d",
-  "size": 16660856,
-  "notes": "新增更新源选择：检查更新旁可选「首选源」「备用源」，默认首选源，网络不通可自己换源重试",
+  "version": "2.7.11",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/858764028",
+  "filename": "miaosou_installer_v2.7.11.exe",
+  "sha256": "084f35a3bddc355c231b5486b22089a9d3eb7e80bcd1b4eb4f9b260adbd3b771",
+  "size": 16658994,
+  "notes": "未激活时结果只显示前 100 条：列表底部新增提示条，每次运行首次翻到 100 条再提醒一次；激活后不限",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
