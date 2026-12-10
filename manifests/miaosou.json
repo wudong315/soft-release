@@ -1,11 +1,11 @@
 {
   "app": "秒搜",
   "version": "2.7.16",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/860361655",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/476660369",
   "filename": "miaosou_installer_v2.7.16.exe",
   "sha256": "daf3785e4d651d10bf1ed84294bb39abc121d7f4b7aa5c0ac266a69a16a0d78f",
   "size": 20133185,
-  "notes": "顶栏新增「检查更新」「授权」，与净卸对齐；索引进目录排除运行时缓存（sandbox_runtime/node_modules/GPUCache 等），搜索结果更干净",
+  "notes": "秒搜 2.7.16",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
