@@ -1,11 +1,11 @@
 {
   "app": "秒搜",
-  "version": "2.7.11",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/858764028",
-  "filename": "miaosou_installer_v2.7.11.exe",
-  "sha256": "084f35a3bddc355c231b5486b22089a9d3eb7e80bcd1b4eb4f9b260adbd3b771",
-  "size": 16658994,
-  "notes": "未激活时结果只显示前 100 条：列表底部新增提示条，每次运行首次翻到 100 条再提醒一次；激活后不限",
+  "version": "2.7.15",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/859395168",
+  "filename": "miaosou_installer_v2.7.15.exe",
+  "sha256": "86db1fae13ca3ea47fdb128e76428ed29d913ba3a18ffdc3faee9541609e14f3",
+  "size": 20133304,
+  "notes": "界面补上 SWF 科技纹理，开窗白闪根治",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
