@@ -1,11 +1,11 @@
 {
   "app": "净卸",
-  "version": "1.1.38",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/857559949",
-  "filename": "jingxie_installer_v1.1.38.exe",
-  "sha256": "3776fca0e4ef812321f09adb347213009dc7f72a0dedd2cb060d482cc3c0bc53",
-  "size": 15415065,
-  "notes": "更新源可自己切换：检查更新旁选「首选源」或「备用源」，默认首选源",
+  "version": "1.1.42",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/859396885",
+  "filename": "jingxie_installer_v1.1.42.exe",
+  "sha256": "425dded6aa93de093c654896022bd5ef0dfa4fddb302d3d5474006b459a9d9e7",
+  "size": 15469898,
+  "notes": "详情栏补上 SWF 科技纹理，开窗白闪根治，包体回落至 14.8 MB",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
