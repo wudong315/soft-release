@@ -1,11 +1,11 @@
 {
   "app": "桌面发光时钟",
-  "version": "1.4.7",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/857507453",
-  "filename": "clock_installer_v1.4.7.exe",
-  "sha256": "867ee638c423d82f9b783bcbb767c87d1732cd2da7dd6772bb04520140195a25",
-  "size": 21612397,
-  "notes": "新增更新源选择：检查更新旁可选「首选源」「备用源」，默认首选源，网络不通可自己换源重试",
+  "version": "1.4.8",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/858765897",
+  "filename": "clock_installer_v1.4.8.exe",
+  "sha256": "58b773cabedc49f3efcd16298ff73383ed00d145461c65d00cd85fc74f0b7920",
+  "size": 21615918,
+  "notes": "未激活时时钟临时压到 10% 透明度并在正中显示「未激活」，设置五个页签与四个参数按钮锁住，只留关闭时钟/更新/授权；激活或试用期全功能放开，不改动你原来保存的设置",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
