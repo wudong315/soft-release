@@ -1,11 +1,11 @@
 {
   "app": "净卸",
-  "version": "1.1.42",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/859396885",
-  "filename": "jingxie_installer_v1.1.42.exe",
-  "sha256": "425dded6aa93de093c654896022bd5ef0dfa4fddb302d3d5474006b459a9d9e7",
-  "size": 15469898,
-  "notes": "详情栏补上 SWF 科技纹理，开窗白闪根治，包体回落至 14.8 MB",
+  "version": "1.1.43",
+  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/860366973",
+  "filename": "jingxie_installer_v1.1.43.exe",
+  "sha256": "bd8aa8dd13b7cbd7daaa4af1beda8847968c1afe74cd6197cb1fdd1a4a203264",
+  "size": 15466589,
+  "notes": "「清理残留」窗口标题改为「独立扫描，不依赖卸载流程」，去掉与激活口径冲突的「随时可用」",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-10"
