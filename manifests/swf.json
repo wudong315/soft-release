@@ -1,11 +1,11 @@
 {
   "app": "SWF转换器",
-  "version": "1.1.13",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.13/swf_installer_v1.1.13.exe",
-  "filename": "swf_installer_v1.1.13.exe",
-  "sha256": "47a874bcd17bdad0852cc9831b93e5a840aa900da67f6b357100db8d1708ab3b",
-  "size": 42073263,
-  "notes": "新增：标题栏「检查更新」，可直接在线升级；首选源不通会自动切腾讯云备用源",
+  "version": "1.1.14",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.14/swf_installer_v1.1.14.exe",
+  "filename": "swf_installer_v1.1.14.exe",
+  "sha256": "db117d1c46e0495beeb61ec7c75b78cfd9dcbcd76ed50279ccf7e8d3ccaf16c0",
+  "size": 42484899,
+  "notes": "新增：标题栏「检查更新」「授权」按钮；接入 7 天试用 + 离线激活（机器码一机一码），未激活一次只能转换 1 个文件；首选源不通自动切腾讯云备用源。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-11"
