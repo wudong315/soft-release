@@ -1,12 +1,12 @@
 {
   "app": "桌面发光时钟",
-  "version": "1.4.10",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/859401474",
-  "filename": "clock_installer_v1.4.10.exe",
-  "sha256": "ebd9526a9be7b573e5c9f1b1d27046daa7ad19deb26271f28ddd72f627d54636",
-  "size": 21615354,
-  "notes": "设置窗换 SWF 深色皮肤 + 纹理，白标题栏变深",
+  "version": "1.4.11",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.11/clock_installer_v1.4.11.exe",
+  "filename": "clock_installer_v1.4.11.exe",
+  "sha256": "7e791745ef578ac7bad1e526fb0d740f34e137c13f3218174ba168a6d320558b",
+  "size": 21617734,
+  "notes": "修复：授权窗里激活成功后，桌面时钟面板还继续显示「未激活」+10% 透明（原来授权状态缓存 30 秒且激活后不清），现在状态文件一变立刻重判，一秒内恢复全亮；设置页签锁同步解锁。",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-10"
+  "published": "2026-12-11"
 }
