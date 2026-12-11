@@ -1,12 +1,12 @@
 {
   "app": "秒搜",
-  "version": "2.7.16",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/476660369",
-  "filename": "miaosou_installer_v2.7.16.exe",
-  "sha256": "daf3785e4d651d10bf1ed84294bb39abc121d7f4b7aa5c0ac266a69a16a0d78f",
-  "size": 20133185,
-  "notes": "秒搜 2.7.16",
+  "version": "2.7.17",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v2.7.17/miaosou_installer_v2.7.17.exe",
+  "filename": "miaosou_installer_v2.7.17.exe",
+  "sha256": "5f9a41a8d0816be833069f4b7c5ec69fd91d32f1b8377d25df79b81e9f0db7a2",
+  "size": 20136445,
+  "notes": "修：同一张激活码在本机原授权已到期后重复粘贴，不再假成功写入当天，改为直接拒绝并提示续期；0 天文案改为「今天到期」",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-10"
+  "published": "2026-12-11"
 }
