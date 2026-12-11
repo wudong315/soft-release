@@ -1,0 +1,12 @@
+{
+  "app": "SWF转换器",
+  "version": "1.1.12",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.12/swf_installer_v1.1.12.exe",
+  "filename": "swf_installer_v1.1.12.exe",
+  "sha256": "17fd652d4da4c866b9d02af5243af76de54c279d1bb3690f66728a1386d8e483",
+  "size": 42075017,
+  "notes": "新增：标题栏「检查更新」，可直接在线升级（GitHub + 腾讯云双源）",
+  "mandatory": false,
+  "allow_downgrade": false,
+  "published": "2026-12-11"
+}
