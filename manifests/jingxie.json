@@ -1,12 +1,12 @@
 {
   "app": "净卸",
-  "version": "1.1.43",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/860366973",
-  "filename": "jingxie_installer_v1.1.43.exe",
-  "sha256": "bd8aa8dd13b7cbd7daaa4af1beda8847968c1afe74cd6197cb1fdd1a4a203264",
-  "size": 15466589,
-  "notes": "「清理残留」窗口标题改为「独立扫描，不依赖卸载流程」，去掉与激活口径冲突的「随时可用」",
+  "version": "1.1.44",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.44/jingxie_installer_v1.1.44.exe",
+  "filename": "jingxie_installer_v1.1.44.exe",
+  "sha256": "2f40556792a9157b2dc486a3ef4c7c1bf9da19450ca1da39e97fb4fa1be33baa",
+  "size": 15469600,
+  "notes": "修：同一张激活码在本机原授权已到期后重复粘贴，不再假成功写入当天，改为直接拒绝并提示续期；0 天文案改为「今天到期」",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-10"
+  "published": "2026-12-11"
 }
