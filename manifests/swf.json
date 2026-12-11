@@ -1,11 +1,11 @@
 {
   "app": "SWF转换器",
-  "version": "1.1.12",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.12/swf_installer_v1.1.12.exe",
-  "filename": "swf_installer_v1.1.12.exe",
-  "sha256": "17fd652d4da4c866b9d02af5243af76de54c279d1bb3690f66728a1386d8e483",
-  "size": 42075017,
-  "notes": "新增：标题栏「检查更新」，可直接在线升级（GitHub + 腾讯云双源）",
+  "version": "1.1.13",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.13/swf_installer_v1.1.13.exe",
+  "filename": "swf_installer_v1.1.13.exe",
+  "sha256": "47a874bcd17bdad0852cc9831b93e5a840aa900da67f6b357100db8d1708ab3b",
+  "size": 42073263,
+  "notes": "新增：标题栏「检查更新」，可直接在线升级；首选源不通会自动切腾讯云备用源",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-11"
