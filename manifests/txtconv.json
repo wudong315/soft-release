@@ -1,12 +1,12 @@
 {
   "app": "文本格式转换器",
-  "version": "2.23",
-  "url": "https://api.github.com/repos/wudong315/soft-release/releases/assets/859398208",
-  "filename": "txtconv_installer_v2.23.exe",
-  "sha256": "c08027ce9b088502aeb78bcaa7af68bdfe8338f582122ad5dc31a3a377fae4b3",
-  "size": 42706469,
-  "notes": "换 SWF 配色 + 深色标题栏，修复双击弹两个窗口",
+  "version": "2.24",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v2.24/txtconv_installer_v2.24.exe",
+  "filename": "txtconv_installer_v2.24.exe",
+  "sha256": "5073f6117342ce0fce955c2720cc0253b62f2b855350974b3287678b633b4a19",
+  "size": 42706652,
+  "notes": "修：同一张激活码在本机原授权已到期后重复粘贴，不再假成功写入当天，改为直接拒绝并提示续期；0 天文案改为「今天到期」",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-10"
+  "published": "2026-12-11"
 }
