@@ -1,11 +1,11 @@
 {
   "app": "文本格式转换器",
-  "version": "2.24",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v2.24/txtconv_installer_v2.24.exe",
-  "filename": "txtconv_installer_v2.24.exe",
-  "sha256": "5073f6117342ce0fce955c2720cc0253b62f2b855350974b3287678b633b4a19",
-  "size": 42706652,
-  "notes": "修：同一张激活码在本机原授权已到期后重复粘贴，不再假成功写入当天，改为直接拒绝并提示续期；0 天文案改为「今天到期」",
+  "version": "2.25",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v2.25/txtconv_installer_v2.25.exe",
+  "filename": "txtconv_installer_v2.25.exe",
+  "sha256": "74060348522d53c0307bb362f6e34ea6a757483685aec25d094c2a59cb107a6f",
+  "size": 42707704,
+  "notes": "列表补右键菜单（移除所选/清空/全选）与 Delete 删除；多选删除改为按下标倒序，修掉边删边取删错文件的 bug",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-11"
