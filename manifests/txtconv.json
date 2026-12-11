@@ -1,11 +1,11 @@
 {
   "app": "文本格式转换器",
-  "version": "2.25",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v2.25/txtconv_installer_v2.25.exe",
-  "filename": "txtconv_installer_v2.25.exe",
-  "sha256": "74060348522d53c0307bb362f6e34ea6a757483685aec25d094c2a59cb107a6f",
-  "size": 42707704,
-  "notes": "列表补右键菜单（移除所选/清空/全选）与 Delete 删除；多选删除改为按下标倒序，修掉边删边取删错文件的 bug",
+  "version": "2.26",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v2.26/txtconv_installer_v2.26.exe",
+  "filename": "txtconv_installer_v2.26.exe",
+  "sha256": "d6d8d48b87ceb0b8f4562541bc8c608e6fdf356297ef427b0dc1145be6116073",
+  "size": 42709262,
+  "notes": "修复：样式表缺失的 docx（飞书/第三方工具导出）转换时报 NoneType object has no attribute name，改为判空并回退按大纲级别识别标题",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-11"
