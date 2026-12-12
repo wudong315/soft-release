@@ -1,0 +1,12 @@
+{
+  "app": "星禾安卓启动器",
+  "version": "0.2.0",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.0/apklauncher_installer_v0.2.0.exe",
+  "filename": "apklauncher_installer_v0.2.0.exe",
+  "sha256": "f7c6d2c1abe24bbec38b54d5d112513f9534e48e1fbab2ccd0095d6af85b8827",
+  "size": 15461450,
+  "notes": "首个版本：Android App 一键在电脑上跑（基于雷电模拟器）",
+  "mandatory": false,
+  "allow_downgrade": false,
+  "published": "2026-12-12"
+}
