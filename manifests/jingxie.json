@@ -1,12 +1,12 @@
 {
   "app": "净卸",
-  "version": "1.1.44",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.44/jingxie_installer_v1.1.44.exe",
-  "filename": "jingxie_installer_v1.1.44.exe",
-  "sha256": "2f40556792a9157b2dc486a3ef4c7c1bf9da19450ca1da39e97fb4fa1be33baa",
-  "size": 15469600,
-  "notes": "修：同一张激活码在本机原授权已到期后重复粘贴，不再假成功写入当天，改为直接拒绝并提示续期；0 天文案改为「今天到期」",
+  "version": "1.1.47",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.47/jingxie_installer_v1.1.47.exe",
+  "filename": "jingxie_installer_v1.1.47.exe",
+  "sha256": "f365fed356a85ca8c6065554504f0105601f8551bad24df84a5e7df1b2520b5f",
+  "size": 15475317,
+  "notes": "修复：卸载完成后「请稍候」窗口不自动关闭；窗口文字随进度实时刷新；右上角×改为停止跟踪；窗口改为居中显示",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-11"
+  "published": "2026-12-22"
 }
