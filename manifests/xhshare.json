@@ -1,11 +1,11 @@
 {
   "app": "星禾共享",
-  "version": "0.2.54",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.54/xhshare_installer_v0.2.54.exe",
-  "filename": "xhshare_installer_v0.2.54.exe",
-  "sha256": "d5c3eb01873741e2691fb83a3c38d16deead81451688ea043faa0d0c6c5668df",
-  "size": 30274554,
-  "notes": "顶栏加「更新源：首选源/备用源」下拉，点开就能切，照星禾日常口径（不记忆、每次启动回首选源）",
+  "version": "0.2.55",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.55/xhshare_installer_v0.2.55.exe",
+  "filename": "xhshare_installer_v0.2.55.exe",
+  "sha256": "f7b0d4a07e21cb3597e058fd926bf7c7173bfd2144a88c6100a249e342819907",
+  "size": 30283431,
+  "notes": "1) 设备发现按虚拟网卡实际网段扫描，不再写死 10.126.126.；虚拟地址存错网段会自动纠正（虚拟机那次连不上就是这个原因）2) 设备栏每台显示延迟（直连/中继一眼可辨），底部状态栏加一行体检：在线台数·中继数·链路数·本机地址 3) 端口被占时点名是谁占的，不再只说“换个端口” 4) 自动扫描不再把状态栏刷成“正在找设备”",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-24"
