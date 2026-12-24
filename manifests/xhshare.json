@@ -1,11 +1,11 @@
 {
   "app": "星禾共享",
-  "version": "0.2.58",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.58/xhshare_installer_v0.2.58.exe",
-  "filename": "xhshare_installer_v0.2.58.exe",
-  "sha256": "eba3576957659a47e35a9d049ea1fab888560f0e472a79c1fe47bcf9d6cca49a",
-  "size": 30300016,
-  "notes": "1) 关窗口不再退程序：默认收进右下角托盘，共享继续，别人照样能访问；托盘图标左键唤回、右键可停止共享或退出（可在设置里改成退出即停）。2) 工具条新增筛选框（Ctrl+F 直接输入，Esc 清空），路径行显示筛出几项/共几项。3) 路径行显示共享目录剩余空间，如 剩 39.8 GB / 共 179.0 GB。4) 每次打开固定从「全部」视图开始，不再记住上次的分组视图。5) 设置窗底部的保存/关闭不再被推出屏幕：按钮固定在底部、内容超长可滚动，展开高级设置也不会压到任务栏。",
+  "version": "0.2.59",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.59/xhshare_installer_v0.2.59.exe",
+  "filename": "xhshare_installer_v0.2.59.exe",
+  "sha256": "b74a25cd48689398c708f50a70214eb66f4f6c411d6e77d89854314661309a0b",
+  "size": 30302158,
+  "notes": "0.2.59：托盘图标在资源管理器重启后自动恢复；「全部」视图剩余空间标明是本机；筛选框输入防抖不再每字重画；托盘「停止共享」自动把窗口弹回来；内核宿主改为校验 exe 路径，装过的机器不会再误用源码版内核。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-25"
