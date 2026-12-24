@@ -1,11 +1,11 @@
 {
   "app": "星禾共享",
-  "version": "0.2.60",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.60/xhshare_installer_v0.2.60.exe",
-  "filename": "xhshare_installer_v0.2.60.exe",
-  "sha256": "320ae3a777bd6b56c27b10a0928ed0bb792c7c81a6398c8df18e3ed391ad29ea",
-  "size": 30310146,
-  "notes": "修托盘崩溃：64 位句柄截断导致每次启动 3 次内存访问违例（托盘线程一启动就越界）；修 explorer 重启后托盘图标重挂失败的问题；清掉调试期遗留目录。",
+  "version": "0.2.61",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.61/xhshare_installer_v0.2.61.exe",
+  "filename": "xhshare_installer_v0.2.61.exe",
+  "sha256": "6f3dc4ab42f9ce6f196891d96ca2ea16dc707e7238fbb45680c29cd47a154576",
+  "size": 30307675,
+  "notes": "「全部」视图的大图标补上来源标注：每项下面一行小字写清「来自 本机 / 吴东主机 / 某台电脑」，和列表视图那列「来自」完全一致；单台或分组视图不显示这一行，格子仍按原高度。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-25"
