@@ -1,11 +1,11 @@
 {
   "app": "星禾共享",
-  "version": "0.2.53",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.53/xhshare_installer_v0.2.53.exe",
-  "filename": "xhshare_installer_v0.2.53.exe",
-  "sha256": "21321c9c4246dcf7cf1252f2d13d2547bb4e19dac73a04ff77d93da6b4858ee1",
-  "size": 30270933,
-  "notes": "主题只留深色/浅色两档（去掉分不出的中性灰，老配置自动回落深色）；检查更新接上备用源",
+  "version": "0.2.54",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.54/xhshare_installer_v0.2.54.exe",
+  "filename": "xhshare_installer_v0.2.54.exe",
+  "sha256": "d5c3eb01873741e2691fb83a3c38d16deead81451688ea043faa0d0c6c5668df",
+  "size": 30274554,
+  "notes": "顶栏加「更新源：首选源/备用源」下拉，点开就能切，照星禾日常口径（不记忆、每次启动回首选源）",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-24"
