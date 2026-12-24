@@ -1,11 +1,11 @@
 {
   "app": "星禾共享",
-  "version": "0.2.57",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.57/xhshare_installer_v0.2.57.exe",
-  "filename": "xhshare_installer_v0.2.57.exe",
-  "sha256": "1d33283c9ab244b2052b7ebcc21c5ecc71aff39b189190ae0f69a09448d83b93",
-  "size": 30288778,
-  "notes": "1) 启动提速：打开后先按已知设备快扫，设备栏约 5 秒亮（原来约 10 秒），随后后台补一次全量扫描，发现新设备能力不变。2) 冷启动（内核也没起）设备亮起从约 16-17 秒缩到 11-12 秒。3) 其余功能与 v0.2.55 一致。",
+  "version": "0.2.58",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.58/xhshare_installer_v0.2.58.exe",
+  "filename": "xhshare_installer_v0.2.58.exe",
+  "sha256": "eba3576957659a47e35a9d049ea1fab888560f0e472a79c1fe47bcf9d6cca49a",
+  "size": 30300016,
+  "notes": "1) 关窗口不再退程序：默认收进右下角托盘，共享继续，别人照样能访问；托盘图标左键唤回、右键可停止共享或退出（可在设置里改成退出即停）。2) 工具条新增筛选框（Ctrl+F 直接输入，Esc 清空），路径行显示筛出几项/共几项。3) 路径行显示共享目录剩余空间，如 剩 39.8 GB / 共 179.0 GB。4) 每次打开固定从「全部」视图开始，不再记住上次的分组视图。5) 设置窗底部的保存/关闭不再被推出屏幕：按钮固定在底部、内容超长可滚动，展开高级设置也不会压到任务栏。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-25"
