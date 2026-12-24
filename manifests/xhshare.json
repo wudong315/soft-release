@@ -1,12 +1,12 @@
 {
   "app": "星禾共享",
-  "version": "0.2.55",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.55/xhshare_installer_v0.2.55.exe",
-  "filename": "xhshare_installer_v0.2.55.exe",
-  "sha256": "f7b0d4a07e21cb3597e058fd926bf7c7173bfd2144a88c6100a249e342819907",
-  "size": 30283431,
-  "notes": "1) 设备发现按虚拟网卡实际网段扫描，不再写死 10.126.126.；虚拟地址存错网段会自动纠正（虚拟机那次连不上就是这个原因）2) 设备栏每台显示延迟（直连/中继一眼可辨），底部状态栏加一行体检：在线台数·中继数·链路数·本机地址 3) 端口被占时点名是谁占的，不再只说“换个端口” 4) 自动扫描不再把状态栏刷成“正在找设备”",
+  "version": "0.2.57",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.57/xhshare_installer_v0.2.57.exe",
+  "filename": "xhshare_installer_v0.2.57.exe",
+  "sha256": "1d33283c9ab244b2052b7ebcc21c5ecc71aff39b189190ae0f69a09448d83b93",
+  "size": 30288778,
+  "notes": "1) 启动提速：打开后先按已知设备快扫，设备栏约 5 秒亮（原来约 10 秒），随后后台补一次全量扫描，发现新设备能力不变。2) 冷启动（内核也没起）设备亮起从约 16-17 秒缩到 11-12 秒。3) 其余功能与 v0.2.55 一致。",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-24"
+  "published": "2026-12-25"
 }
