@@ -1,11 +1,11 @@
 {
   "app": "星禾共享",
-  "version": "0.2.61",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.61/xhshare_installer_v0.2.61.exe",
-  "filename": "xhshare_installer_v0.2.61.exe",
-  "sha256": "6f3dc4ab42f9ce6f196891d96ca2ea16dc707e7238fbb45680c29cd47a154576",
-  "size": 30307675,
-  "notes": "「全部」视图的大图标补上来源标注：每项下面一行小字写清「来自 本机 / 吴东主机 / 某台电脑」，和列表视图那列「来自」完全一致；单台或分组视图不显示这一行，格子仍按原高度。",
+  "version": "0.2.62",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.62/xhshare_installer_v0.2.62.exe",
+  "filename": "xhshare_installer_v0.2.62.exe",
+  "sha256": "569a266baf1435a5cf2c16281dd974b211ebead472263adca8a6649c292c794e",
+  "size": 30311828,
+  "notes": "大图标视图超长文件名改单行省略号；设置窗加宽到 620 不再需要滚动，底部说明与按钮同屏可见；授权签发器产品清单加入星禾共享",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-25"
