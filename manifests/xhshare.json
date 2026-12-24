@@ -1,11 +1,11 @@
 {
   "app": "星禾共享",
-  "version": "0.2.59",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.59/xhshare_installer_v0.2.59.exe",
-  "filename": "xhshare_installer_v0.2.59.exe",
-  "sha256": "b74a25cd48689398c708f50a70214eb66f4f6c411d6e77d89854314661309a0b",
-  "size": 30302158,
-  "notes": "0.2.59：托盘图标在资源管理器重启后自动恢复；「全部」视图剩余空间标明是本机；筛选框输入防抖不再每字重画；托盘「停止共享」自动把窗口弹回来；内核宿主改为校验 exe 路径，装过的机器不会再误用源码版内核。",
+  "version": "0.2.60",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.60/xhshare_installer_v0.2.60.exe",
+  "filename": "xhshare_installer_v0.2.60.exe",
+  "sha256": "320ae3a777bd6b56c27b10a0928ed0bb792c7c81a6398c8df18e3ed391ad29ea",
+  "size": 30310146,
+  "notes": "修托盘崩溃：64 位句柄截断导致每次启动 3 次内存访问违例（托盘线程一启动就越界）；修 explorer 重启后托盘图标重挂失败的问题；清掉调试期遗留目录。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-25"
