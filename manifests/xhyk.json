@@ -1,11 +1,11 @@
 {
   "app": "星禾影库",
-  "version": "1.3.15",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.3.15/xhyk_installer_v1.3.15.exe",
-  "filename": "xhyk_installer_v1.3.15.exe",
-  "sha256": "919e1a36bc9a59a20e9cf4cb3e63517a2d8bd777faf989b686b1442dd69c4ae5",
-  "size": 56430191,
-  "notes": "修：网页壳里点「检查更新」/「授权」的弹框被浏览器窗口压在后面，看着像没反应——现在弹框会置顶并按屏幕居中显示；连点也不再叠出多个框（1.3.14 的抬窗方案在本机实测无效，改用真正置顶）",
+  "version": "1.3.16",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.3.16/xhyk_installer_v1.3.16.exe",
+  "filename": "xhyk_installer_v1.3.16.exe",
+  "sha256": "1d5b66229021f7b7942e4549c3c5363406f4bf322c5e8594d42e47b3db7bbec6",
+  "size": 54060025,
+  "notes": "外部源授权锁：试用到期/未激活时自备源通道与站点全灰、点击提示去激活，设置里外部源页顶部显示提示且检测/添加/启用全灰；后端聚合搜索与联想自动摘掉外部源，只搜本地片库与公开平台；激活后全部恢复，站点配置不丢。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-29"
