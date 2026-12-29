@@ -1,10 +1,11 @@
 {
-  "app": "星禾影库",
-  "version": "0.2.2",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.2/xhyk_android_v0.2.2.apk",
-  "sha256": "E6A46686BE7A09E546CB2CB421DCD9E660BCB3323024DAB223A49741199221A1",
-  "size": 30690760,
-  "notes": "手机独立版 v0.2.2：设置—关于里新增「检查更新」，可自动查新版并一键跳浏览器下载。播放器进度条与音量键沿用上一版。",
+  "app": "星禾影库（安卓）",
+  "version": "0.2.3",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.3/xhyk_android_v0.2.3.apk",
+  "filename": "xhyk_android_v0.2.3.apk",
+  "sha256": "6733e81f9f4627038d274091737f8c793f62be285221118cc37fb694c4d3c598",
+  "size": 30690764,
+  "notes": "安卓 v0.2.3：更新源口径统一为 自动/源1/源2/源3，界面与提示里不出现云名。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-30"
