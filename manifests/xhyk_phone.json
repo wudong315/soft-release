@@ -1,11 +1,11 @@
 {
   "app": "星禾影库（安卓）",
-  "version": "0.2.4",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.4/xhyk_android_v0.2.4.apk",
-  "filename": "xhyk_android_v0.2.4.apk",
-  "sha256": "3e1c30c912f2d1e01861801550d5c86e7c4ffcf560fd8fd7111a3ed666350856",
-  "size": 30694856,
-  "notes": "安卓 v0.2.4：加授权锁（试用 7 天，到期后自备源锁住，输激活码解锁）；设置-关于新增授权区（状态、机器码、粘贴激活码）；更新源口径仍为 自动/源1/源2/源3。",
+  "version": "0.2.5",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.5/xhyk_android_v0.2.5.apk",
+  "filename": "xhyk_android_v0.2.5.apk",
+  "sha256": "4a65c32dda161786a92a836cb9c334670fdbb73aee86e461c9cdc3eb336938c2",
+  "size": 30703148,
+  "notes": "安卓 v0.2.5：试用起点改到手机公共目录，卸载重装不再重置；授权码跟着保存在手机里，重装后自动恢复激活；能识别系统时间被往回拨。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-30"
