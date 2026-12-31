@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.4.2",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.2/xhmusic_installer_v1.4.2.exe",
-  "filename": "xhmusic_installer_v1.4.2.exe",
-  "sha256": "8b68803e5a7dd2016760ebb807fb796949ce1de34a30ba9a7cf1c8f153912e67",
-  "size": 77580547,
-  "notes": "1. 本地音乐/已下载新增「时长」列(mp3/flac/m4a/wav)\n2. 新增「虚拟分组」：软件里起名分组，不用去磁盘建文件夹、不搬文件\n3. 添加文件夹新增「跳过这些字」与「最短时长」，挡住资料/图鉴/提示音\n4. 修：切换分组时旧结果覆盖新列表",
+  "version": "1.4.3",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.3/xhmusic_installer_v1.4.3.exe",
+  "filename": "xhmusic_installer_v1.4.3.exe",
+  "sha256": "0ca854e5ba6c2397b58959e880e8475324f21f90e07680d3dc19b28b3c97f36c",
+  "size": 77579070,
+  "notes": "v1.4.3：1) 修好底栏暂停按不动（本地音乐/已下载里点行内播放时，暂停键以前不生效）；2) 播放按钮图标状态修对（停着是三角、播放中是两条竖线）；3) 新增播放快捷键：空格播放/暂停、Ctrl+左右切上下首、左右键前后5秒、Shift+左右前后30秒、上下键音量、M静音、L歌词、P播放列表、斜杠搜索、问号看快捷键表；4) 列表循环播到队尾会绕回第一首。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-01"
