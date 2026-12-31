@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.4.7",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.7/xhmusic_installer_v1.4.7.exe",
-  "filename": "xhmusic_installer_v1.4.7.exe",
-  "sha256": "39c2c7f47eb59cb23b54ed3a65f1b438accc8527600fb31c26f422013b920d15",
-  "size": 80578017,
-  "notes": "1. 搜索结果支持加载更多：首次每个源 8 首，点底部按钮每个源再补 20 首，可以一直往下加载。2. 音源胶囊支持右键改名：留空恢复原名，只改显示不改下载目录。",
+  "version": "1.4.8",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.8/xhmusic_installer_v1.4.8.exe",
+  "filename": "xhmusic_installer_v1.4.8.exe",
+  "sha256": "14d1e04ca5d94effd6cb112ad01a1a4be2d918b5e9144330342ed4382a874033",
+  "size": 80577614,
+  "notes": "1. 搜索结果往下滑到底就自动接着加载，不用再点按钮（按钮保留做兜底）\n2. 加载更多固定用当前关键词，改输入框不会串词\n3. 首屏结果不满一屏时自动补一批",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-01"
