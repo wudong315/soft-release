@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.4.4",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.4/xhmusic_installer_v1.4.4.exe",
-  "filename": "xhmusic_installer_v1.4.4.exe",
-  "sha256": "aa8868a1de2679dcf421fa9630892eea09c28c1fb788dd4028c0fd79bb6346bf",
-  "size": 77586373,
-  "notes": "网易云音乐修通：搜索秒出结果，点歌时才取播放地址，第一次点就自动开唱；QQ 音乐从源列表移除（取不到播放地址）；酷狗、咪咕、酷我恢复正常",
+  "version": "1.4.5",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.5/xhmusic_installer_v1.4.5.exe",
+  "filename": "xhmusic_installer_v1.4.5.exe",
+  "sha256": "3b266edf18f84670ea7588a9c9200b72d35cc9ce13c36859bc0b9a017f342532",
+  "size": 77587814,
+  "notes": "已下载列表显示音质标签（无损/320k/标准）和中文站名；下载完不用重启，切到本地音乐即可看到新歌；取消试用，未激活只保留在线试听。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-01"
