@@ -1,11 +1,11 @@
 {
   "app": "星禾影库（安卓）",
-  "version": "0.2.7",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.7/xhyk_android_v0.2.7.apk",
-  "filename": "xhyk_android_v0.2.7.apk",
-  "sha256": "020523d7fdaf9378961a39b0ff11f0293a12c4ce94ab72179763479b5bc3693a",
-  "size": 30703152,
-  "notes": "安卓 v0.2.7：顶栏恢复 设置/源/更新/授权 四个入口；更新源可选 自动、源1、源2、源3 并记住；复制机器码改走系统剪贴板，复制成功才提示；机器码点一下可全选",
+  "version": "0.2.8",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.8/xhyk_android_v0.2.8.apk",
+  "filename": "xhyk_android_v0.2.8.apk",
+  "sha256": "27ffdbc7545c6ada464d5729cdb0034a0cac2186935ac169a351f090f67b0906",
+  "size": 31326176,
+  "notes": "新版图标：青绿播放三角 + 随机五角星，四角透明并加自适应图标（桌面无白边）",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-31"
