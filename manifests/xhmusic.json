@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.1.1",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.1/xhmusic_installer_v1.1.1.exe",
-  "filename": "xhmusic_installer_v1.1.1.exe",
-  "sha256": "141b375df5b9961f4cc40112fa6196c6f04dbe8f217a9a38e50401c515f3b238",
-  "size": 77413080,
-  "notes": "优化：优先无损与音质角标；新增音效（原声/重低音/超重低音/人声/流行/摇滚/古典/自定义）；音量默认拉满；新图标；修专辑NULL",
+  "version": "1.1.2",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.2/xhmusic_installer_v1.1.2.exe",
+  "filename": "xhmusic_installer_v1.1.2.exe",
+  "sha256": "dd9236233ae9d38d483866a6ac5d0cb9facfd62a7c9331d6a5f90e3d393e1bb1",
+  "size": 77498844,
+  "notes": "1. 修复图标圆角外那圈描边（四角彻底透明）\n2. 修复「原声 / 重低音」等音效点了不切换\n3. 新增酷狗音乐源，默认勾选（咪咕 + 酷我 + 酷狗）\n4. 音乐源胶囊可左右拖动、记住上次勾选的源\n5. 记住窗口大小与位置，关窗即退出、下次照原位打开\n6. 搜索提速：QQ / 网易云这类解析不出来的源不再干等到超时",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-31"
