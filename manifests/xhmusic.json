@@ -1,12 +1,12 @@
 {
   "app": "星禾音乐",
-  "version": "1.4.0",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.0/xhmusic_installer_v1.4.0.exe",
-  "filename": "xhmusic_installer_v1.4.0.exe",
-  "sha256": "6d1aa94344f96fce37070535122c71868ceab9be4c2088ddccb75e5b12eb8944",
-  "size": 77535028,
-  "notes": "v1.4.0：音乐源行加「本地音乐」入口（可添加任意文件夹/整盘、自己分组改名、后台扫描不用等）；已下载页签加「清空已下载」与「重扫目录」；搜索结果/已下载/本地音乐/播放队列都支持勾选与批量操作（播放所选/下一首播放/加入播放列表/下载所选）。",
+  "version": "1.4.1",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.1/xhmusic_installer_v1.4.1.exe",
+  "filename": "xhmusic_installer_v1.4.1.exe",
+  "sha256": "5aab14fd890120929b8fd0296e64d5ce94cd350e2456e89316e86e5e42982698",
+  "size": 77537720,
+  "notes": "v1.4.1：播放列表加「清空」一键全清（不动已下载文件）；列表内可搜歌过滤；列表支持拖动换顺序；关闭软件后播放列表会保留；右键菜单可打开所在文件夹、复制歌名；底栏显示列表首数、抽屉显示总时长；只有点播或手动加入才进列表，搜索不再自动灌入。",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-31"
+  "published": "2027-01-01"
 }
