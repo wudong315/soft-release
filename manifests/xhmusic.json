@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.4.5",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.5/xhmusic_installer_v1.4.5.exe",
-  "filename": "xhmusic_installer_v1.4.5.exe",
-  "sha256": "3b266edf18f84670ea7588a9c9200b72d35cc9ce13c36859bc0b9a017f342532",
-  "size": 77587814,
-  "notes": "已下载列表显示音质标签（无损/320k/标准）和中文站名；下载完不用重启，切到本地音乐即可看到新歌；取消试用，未激活只保留在线试听。",
+  "version": "1.4.6",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.6/xhmusic_installer_v1.4.6.exe",
+  "filename": "xhmusic_installer_v1.4.6.exe",
+  "sha256": "de08dfb19914e32fdcf3a5abb386585854184d2b1dfea533df44d25f24e5e9b4",
+  "size": 80574248,
+  "notes": "内置 LenoMusic 引擎，新增酷我无损源可下整首 FLAC 无损；顶栏新增音源更新按钮，音源包跟随上游自动更新",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-01"
