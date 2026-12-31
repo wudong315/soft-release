@@ -1,11 +1,11 @@
 {
   "app": "星禾影库（安卓）",
-  "version": "0.2.8",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.8/xhyk_android_v0.2.8.apk",
-  "filename": "xhyk_android_v0.2.8.apk",
-  "sha256": "27ffdbc7545c6ada464d5729cdb0034a0cac2186935ac169a351f090f67b0906",
-  "size": 31326176,
-  "notes": "新版图标：青绿播放三角 + 随机五角星，四角透明并加自适应图标（桌面无白边）",
+  "version": "0.2.9",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.9/xhyk_android_v0.2.9.apk",
+  "filename": "xhyk_android_v0.2.9.apk",
+  "sha256": "ccd724d47ff43934a2358eb8e8404594cf32ff3de687bd4b228048b8b8f08428",
+  "size": 31326180,
+  "notes": "修复星光影院（czsmh）在手机上搜不到：站点新增 Cookie 校验，已加自动补 Cookie 兜底；与电脑版同一套逻辑，其余不变。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-31"
