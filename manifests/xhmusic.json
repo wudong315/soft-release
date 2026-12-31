@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.4.6",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.6/xhmusic_installer_v1.4.6.exe",
-  "filename": "xhmusic_installer_v1.4.6.exe",
-  "sha256": "de08dfb19914e32fdcf3a5abb386585854184d2b1dfea533df44d25f24e5e9b4",
-  "size": 80574248,
-  "notes": "内置 LenoMusic 引擎，新增酷我无损源可下整首 FLAC 无损；顶栏新增音源更新按钮，音源包跟随上游自动更新",
+  "version": "1.4.7",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.7/xhmusic_installer_v1.4.7.exe",
+  "filename": "xhmusic_installer_v1.4.7.exe",
+  "sha256": "39c2c7f47eb59cb23b54ed3a65f1b438accc8527600fb31c26f422013b920d15",
+  "size": 80578017,
+  "notes": "1. 搜索结果支持加载更多：首次每个源 8 首，点底部按钮每个源再补 20 首，可以一直往下加载。2. 音源胶囊支持右键改名：留空恢复原名，只改显示不改下载目录。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-01"
