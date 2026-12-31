@@ -1,11 +1,11 @@
 {
   "app": "星禾影库（安卓）",
-  "version": "0.2.10",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.10/xhyk_android_v0.2.10.apk",
-  "filename": "xhyk_android_v0.2.10.apk",
-  "sha256": "62337ffa8d40e9221653842184d10e742c20411ed2bc4e8acfbc20416767854d",
+  "version": "0.2.11",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.11/xhyk_android_v0.2.11.apk",
+  "filename": "xhyk_android_v0.2.11.apk",
+  "sha256": "5fd0126f3e1410a461fe32b16a08802c212ea99cc2f49f47265ed7b8c8cb7831",
   "size": 31330276,
-  "notes": "重复添加改按域名判重并复检提示、加完自动保存、网页站搜索支持加载更多、网页站海报走代理显示",
+  "notes": "v0.2.11：提示文案缩短换行、封面先骨架再淡入、封面缓存落盘重启不重抓、网页站翻页支持更多模板、加载更多真正可用",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-31"
