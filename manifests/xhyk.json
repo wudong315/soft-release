@@ -1,12 +1,12 @@
 {
   "app": "星禾影库",
-  "version": "1.3.19",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.3.19/xhyk_installer_v1.3.19.exe",
-  "filename": "xhyk_installer_v1.3.19.exe",
-  "sha256": "4e3742d29e36d994e76a3c5933e0291142818bba7ed1793cb3237cf6df509626",
-  "size": 54450943,
-  "notes": "顶栏更新源下拉只显示 自动/源1/源2/源3 纯名字，不出现任何源的真实名称",
+  "version": "1.3.20",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.3.20/xhyk_installer_v1.3.20.exe",
+  "filename": "xhyk_installer_v1.3.20.exe",
+  "sha256": "b152bc2f4414db274dec3fe3944286d88fd04d6d2a57bbecd96e4bbbc163c7d5",
+  "size": 54776815,
+  "notes": "修复星光影院（czsmh）打不开：站点新增 Cookie 校验，已加自动补 Cookie 兜底重试，原有搜索/详情/播放逻辑全部保留；其余不变。",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-30"
+  "published": "2026-12-31"
 }
