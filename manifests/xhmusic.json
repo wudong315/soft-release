@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.4.3",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.3/xhmusic_installer_v1.4.3.exe",
-  "filename": "xhmusic_installer_v1.4.3.exe",
-  "sha256": "0ca854e5ba6c2397b58959e880e8475324f21f90e07680d3dc19b28b3c97f36c",
-  "size": 77579070,
-  "notes": "v1.4.3：1) 修好底栏暂停按不动（本地音乐/已下载里点行内播放时，暂停键以前不生效）；2) 播放按钮图标状态修对（停着是三角、播放中是两条竖线）；3) 新增播放快捷键：空格播放/暂停、Ctrl+左右切上下首、左右键前后5秒、Shift+左右前后30秒、上下键音量、M静音、L歌词、P播放列表、斜杠搜索、问号看快捷键表；4) 列表循环播到队尾会绕回第一首。",
+  "version": "1.4.4",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.4/xhmusic_installer_v1.4.4.exe",
+  "filename": "xhmusic_installer_v1.4.4.exe",
+  "sha256": "aa8868a1de2679dcf421fa9630892eea09c28c1fb788dd4028c0fd79bb6346bf",
+  "size": 77586373,
+  "notes": "网易云音乐修通：搜索秒出结果，点歌时才取播放地址，第一次点就自动开唱；QQ 音乐从源列表移除（取不到播放地址）；酷狗、咪咕、酷我恢复正常",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-01"
