@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.2.0",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.2.0/xhmusic_installer_v1.2.0.exe",
-  "filename": "xhmusic_installer_v1.2.0.exe",
-  "sha256": "788b8cc3672d795031d8858ee2911d5d4839ad61b6d4180082f6e16576cea6a5",
-  "size": 77504797,
-  "notes": "v1.2.0：酷狗按无损/320k/128k自动取最高档并显示真实音质角标；音乐源胶囊可拖动调换顺序并记住；下载条目右键菜单（打开文件/打开所在文件夹/复制路径/另存为/重新下载/取消下载/移除记录）",
+  "version": "1.3.0",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.3.0/xhmusic_installer_v1.3.0.exe",
+  "filename": "xhmusic_installer_v1.3.0.exe",
+  "sha256": "f0b253072d3aa6122595fa4fef08278551f4875994cd54db54250c0be6772619",
+  "size": 77512055,
+  "notes": "新增已下载歌曲列表与播放列表，修正下载面板排版",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-31"
