@@ -1,11 +1,11 @@
 {
   "app": "星禾影库",
-  "version": "1.3.22",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.3.22/xhyk_1.3.22.exe",
-  "filename": "xhyk_1.3.22.exe",
-  "sha256": "3300536ae690626036a059cd5826304956c845cc8771a914422c17ac16c3d12d",
-  "size": 54782402,
-  "notes": "v1.3.22：提示文案缩短换行、封面先骨架再淡入、封面缓存落盘重启不重抓、网页站翻页支持更多模板、加载更多真正可用",
+  "version": "1.3.23",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.3.23/xhyk_1.3.23.exe",
+  "filename": "xhyk_1.3.23.exe",
+  "sha256": "3d6333ace80b20b8ecd231176d0594fbbb85c1ba516c29cd5335dd2d7126aba5",
+  "size": 54781762,
+  "notes": "修「加载更多」接错内容：翻页时把关键词一起带过去，不再接上站方默认列表；网页站搜索更快；搜太快被站方挡会提示稍后再搜。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-31"
