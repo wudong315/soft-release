@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.4.9",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.9/xhmusic_installer_v1.4.9.exe",
-  "filename": "xhmusic_installer_v1.4.9.exe",
-  "sha256": "29c57c2bc3aa256e402826fd30f9706ad29b7b32db880b2e180bf383d5bbf489",
-  "size": 80582251,
-  "notes": "搜索联想：打字就出提示（搜过的/已下载/本地歌手/在线），↑↓键选、回车直接搜；滚到底自动接着找，补批时底部条显示“正在找…”，不用回滚再向下。",
+  "version": "1.4.10",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.10/xhmusic_installer_v1.4.10.exe",
+  "filename": "xhmusic_installer_v1.4.10.exe",
+  "sha256": "ebc8be687dd7d89d64d977fb877e1b55f201094daea8e0627e6d81dcb2d00a4c",
+  "size": 80585717,
+  "notes": "未激活时：线上歌曲能搜、能看到结果，但点播放不出声；下载和音源包更新锁定；本地音乐（已下载 + 自己加的文件夹）照常可听。激活后全部恢复。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-01"
