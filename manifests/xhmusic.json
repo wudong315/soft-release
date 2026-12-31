@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.4.1",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.1/xhmusic_installer_v1.4.1.exe",
-  "filename": "xhmusic_installer_v1.4.1.exe",
-  "sha256": "5aab14fd890120929b8fd0296e64d5ce94cd350e2456e89316e86e5e42982698",
-  "size": 77537720,
-  "notes": "v1.4.1：播放列表加「清空」一键全清（不动已下载文件）；列表内可搜歌过滤；列表支持拖动换顺序；关闭软件后播放列表会保留；右键菜单可打开所在文件夹、复制歌名；底栏显示列表首数、抽屉显示总时长；只有点播或手动加入才进列表，搜索不再自动灌入。",
+  "version": "1.4.2",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.2/xhmusic_installer_v1.4.2.exe",
+  "filename": "xhmusic_installer_v1.4.2.exe",
+  "sha256": "8b68803e5a7dd2016760ebb807fb796949ce1de34a30ba9a7cf1c8f153912e67",
+  "size": 77580547,
+  "notes": "1. 本地音乐/已下载新增「时长」列(mp3/flac/m4a/wav)\n2. 新增「虚拟分组」：软件里起名分组，不用去磁盘建文件夹、不搬文件\n3. 添加文件夹新增「跳过这些字」与「最短时长」，挡住资料/图鉴/提示音\n4. 修：切换分组时旧结果覆盖新列表",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-01"
