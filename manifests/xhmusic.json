@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.4.8",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.8/xhmusic_installer_v1.4.8.exe",
-  "filename": "xhmusic_installer_v1.4.8.exe",
-  "sha256": "14d1e04ca5d94effd6cb112ad01a1a4be2d918b5e9144330342ed4382a874033",
-  "size": 80577614,
-  "notes": "1. 搜索结果往下滑到底就自动接着加载，不用再点按钮（按钮保留做兜底）\n2. 加载更多固定用当前关键词，改输入框不会串词\n3. 首屏结果不满一屏时自动补一批",
+  "version": "1.4.9",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.9/xhmusic_installer_v1.4.9.exe",
+  "filename": "xhmusic_installer_v1.4.9.exe",
+  "sha256": "29c57c2bc3aa256e402826fd30f9706ad29b7b32db880b2e180bf383d5bbf489",
+  "size": 80582251,
+  "notes": "搜索联想：打字就出提示（搜过的/已下载/本地歌手/在线），↑↓键选、回车直接搜；滚到底自动接着找，补批时底部条显示“正在找…”，不用回滚再向下。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-01"
