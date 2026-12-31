@@ -1,11 +1,11 @@
 {
   "app": "星禾影库（安卓）",
-  "version": "0.2.9",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.9/xhyk_android_v0.2.9.apk",
-  "filename": "xhyk_android_v0.2.9.apk",
-  "sha256": "ccd724d47ff43934a2358eb8e8404594cf32ff3de687bd4b228048b8b8f08428",
-  "size": 31326180,
-  "notes": "修复星光影院（czsmh）在手机上搜不到：站点新增 Cookie 校验，已加自动补 Cookie 兜底；与电脑版同一套逻辑，其余不变。",
+  "version": "0.2.10",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.10/xhyk_android_v0.2.10.apk",
+  "filename": "xhyk_android_v0.2.10.apk",
+  "sha256": "62337ffa8d40e9221653842184d10e742c20411ed2bc4e8acfbc20416767854d",
+  "size": 31330276,
+  "notes": "重复添加改按域名判重并复检提示、加完自动保存、网页站搜索支持加载更多、网页站海报走代理显示",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2026-12-31"
