@@ -1,12 +1,12 @@
 {
   "app": "星禾影库（安卓）",
-  "version": "0.2.5",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.5/xhyk_android_v0.2.5.apk",
-  "filename": "xhyk_android_v0.2.5.apk",
-  "sha256": "4a65c32dda161786a92a836cb9c334670fdbb73aee86e461c9cdc3eb336938c2",
-  "size": 30703148,
-  "notes": "安卓 v0.2.5：试用起点改到手机公共目录，卸载重装不再重置；授权码跟着保存在手机里，重装后自动恢复激活；能识别系统时间被往回拨。",
+  "version": "0.2.7",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhyk-android-v0.2.7/xhyk_android_v0.2.7.apk",
+  "filename": "xhyk_android_v0.2.7.apk",
+  "sha256": "020523d7fdaf9378961a39b0ff11f0293a12c4ce94ab72179763479b5bc3693a",
+  "size": 30703152,
+  "notes": "安卓 v0.2.7：顶栏恢复 设置/源/更新/授权 四个入口；更新源可选 自动、源1、源2、源3 并记住；复制机器码改走系统剪贴板，复制成功才提示；机器码点一下可全选",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-30"
+  "published": "2026-12-31"
 }
