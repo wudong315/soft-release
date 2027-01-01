@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐（安卓）",
-  "version": "0.5.2",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.2/xhmusic_android_v0.5.2.apk",
-  "filename": "xhmusic_android_v0.5.2.apk",
-  "sha256": "aaeea708a688cc93126a28cad6b794566fd385996a7bf260f03fcdb3428dffe1",
-  "size": 30579692,
-  "notes": "搜索结果的历史记录可以点 ✕ 单条删；没封面时的「词」图标换成新的霓虹款；「检查更新」接通 自动/源1/源2/源3。",
+  "version": "0.5.3",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.3/xhmusic_android_v0.5.3.apk",
+  "filename": "xhmusic_android_v0.5.3.apk",
+  "sha256": "b4ff547a1b0ffb553209d1e32be61a0f3d479e316e594b91c498435234ef5d48",
+  "size": 30567404,
+  "notes": "底栏歌名右侧新增三颗常开开关：词 / 列表循环 / 音效；播放页那排按钮已撤掉，进度条更靠下更好拖；「封面」按钮取消，有歌词自动显示歌词、没歌词自动整张封面；「词」图标去掉字改成纯霓虹音符；修复封面只显示半张的问题。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-01"
