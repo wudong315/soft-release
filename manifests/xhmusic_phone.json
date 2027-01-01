@@ -1,0 +1,12 @@
+{
+  "app": "星禾音乐（安卓）",
+  "version": "0.5.2",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.2/xhmusic_android_v0.5.2.apk",
+  "filename": "xhmusic_android_v0.5.2.apk",
+  "sha256": "aaeea708a688cc93126a28cad6b794566fd385996a7bf260f03fcdb3428dffe1",
+  "size": 30579692,
+  "notes": "搜索结果的历史记录可以点 ✕ 单条删；没封面时的「词」图标换成新的霓虹款；「检查更新」接通 自动/源1/源2/源3。",
+  "mandatory": false,
+  "allow_downgrade": false,
+  "published": "2027-01-01"
+}
