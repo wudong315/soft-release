@@ -1,12 +1,12 @@
 {
   "app": "净卸",
-  "version": "1.1.47",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.47/jingxie_installer_v1.1.47.exe",
-  "filename": "jingxie_installer_v1.1.47.exe",
-  "sha256": "f365fed356a85ca8c6065554504f0105601f8551bad24df84a5e7df1b2520b5f",
-  "size": 15475317,
-  "notes": "修复：卸载完成后「请稍候」窗口不自动关闭；窗口文字随进度实时刷新；右上角×改为停止跟踪；窗口改为居中显示",
+  "version": "1.1.48",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.48/jingxie_installer_v1.1.48.exe",
+  "filename": "jingxie_installer_v1.1.48.exe",
+  "sha256": "d5c7c23e9aef603dd0bb562b0de3481929ed1330439663632d51704aaa939f02",
+  "size": 15045622,
+  "notes": "改用三源检查更新：源1 Gitee、源2 GitHub、源3 腾讯云，按顺序自动试读到即用",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-22"
+  "published": "2027-01-01"
 }
