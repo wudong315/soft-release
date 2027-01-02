@@ -1,11 +1,11 @@
 {
   "app": "秒搜",
-  "version": "2.7.18",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v2.7.18/miaosou_installer_v2.7.18.exe",
-  "filename": "miaosou_installer_v2.7.18.exe",
-  "sha256": "d28288a084ad78e4850949aeaa7d05f71f671e1c277d2bd519661509fbf6ec2b",
-  "size": 19712013,
-  "notes": "改用三源检查更新：源1 Gitee、源2 GitHub、源3 腾讯云，按顺序自动试读到即用",
+  "version": "2.7.19",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v2.7.19/miaosou_installer_v2.7.19.exe",
+  "filename": "miaosou_installer_v2.7.19.exe",
+  "sha256": "1a1fd118670d6d31fadf5fcd0d080e74699612fdfffd284f4ac2da0fda12bfb3",
+  "size": 19706725,
+  "notes": "回退到两源，版本号 +1",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-02"
