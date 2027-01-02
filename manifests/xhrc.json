@@ -1,11 +1,11 @@
 {
   "app": "星禾日常",
-  "version": "1.7.57",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.7.57/xhrc_installer_v1.7.57.exe",
-  "filename": "xhrc_installer_v1.7.57.exe",
-  "sha256": "b798c381fbc387d7ed94b52ec47d49cb45991b46ce45415ebab57573eefff690",
-  "size": 22320013,
-  "notes": "星禾日常 1.7.57",
+  "version": "1.7.58",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.7.58/xhrc_installer_v1.7.58.exe",
+  "filename": "xhrc_installer_v1.7.58.exe",
+  "sha256": "ca42d254ab92383ffd0a280deb9ca6538392a87bb980ab0a67616e905e124b22",
+  "size": 22319581,
+  "notes": "在 1.7.55 基础上恢复三源检查更新（源1 Gitee / 源2 GitHub / 源3 腾讯云），保留更新器防重装与配置防覆盖两处保护",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-02"
