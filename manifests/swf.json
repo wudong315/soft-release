@@ -1,11 +1,11 @@
 {
   "app": "SWF转换器",
-  "version": "1.1.16",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.16/swf_installer_v1.1.16.exe",
-  "filename": "swf_installer_v1.1.16.exe",
-  "sha256": "b78b96ff4c74c676f9c0f5584e48ff04d150c8fa7531b847b465df9048463349",
-  "size": 42809668,
-  "notes": "改用三源检查更新：源1 Gitee、源2 GitHub、源3 腾讯云，按顺序自动试读到即用",
+  "version": "1.1.17",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.17/swf_installer_v1.1.17.exe",
+  "filename": "swf_installer_v1.1.17.exe",
+  "sha256": "7746cd41f15a1abff7fab34d4a984dbf4508b4ca5228d154f5b3e74d91bf04f3",
+  "size": 42821279,
+  "notes": "回退到两源，版本号 +1",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-02"
