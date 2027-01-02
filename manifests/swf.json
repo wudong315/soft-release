@@ -1,12 +1,12 @@
 {
   "app": "SWF转换器",
-  "version": "1.1.15",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.15/swf_installer_v1.1.15.exe",
-  "filename": "swf_installer_v1.1.15.exe",
-  "sha256": "1902d7ef8e04f381e8e490fc070f09ab788a857bb779ba908c4c62116be4d506",
-  "size": 42487275,
-  "notes": "修：同一张激活码在本机原授权已到期后重复粘贴，不再假成功写入当天，改为直接拒绝并提示续期；0 天文案改为「今天到期」",
+  "version": "1.1.16",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.16/swf_installer_v1.1.16.exe",
+  "filename": "swf_installer_v1.1.16.exe",
+  "sha256": "b78b96ff4c74c676f9c0f5584e48ff04d150c8fa7531b847b465df9048463349",
+  "size": 42809668,
+  "notes": "改用三源检查更新：源1 Gitee、源2 GitHub、源3 腾讯云，按顺序自动试读到即用",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-11"
+  "published": "2027-01-02"
 }
