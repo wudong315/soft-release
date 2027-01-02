@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.5.1",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.1/xhmusic_installer_v1.5.1.exe",
-  "filename": "xhmusic_installer_v1.5.1.exe",
-  "sha256": "0660bc4b51b395e8248c82c35f989eaf261507f4d953ebf165e26a319dc13380",
-  "size": 80613830,
-  "notes": "云盘登录更省事：连接窗口里点「打开登录页」直接打开授权页，弹窗一打开就自动读剪贴板；令牌失效时不再只说一句「可能失效」，直接告诉你要重新登录拿令牌。手机版同步。",
+  "version": "1.5.2",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.2/xhmusic_installer_v1.5.2.exe",
+  "filename": "xhmusic_installer_v1.5.2.exe",
+  "sha256": "be25539103f53fbbcc7cc046aba5741e06ab726bef0eda09326adfd9a0a27df8",
+  "size": 80625076,
+  "notes": "云盘连接改成「点一下 → 弹阿里云盘官方登录页 → 手机号或扫码登录 → 自动连上」，不用再去 OpenList 注册、也不用手动复制令牌；云盘底层换成阿里云盘网页版接口，功能与界面不变；同时修掉云盘上传同名文件报错。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-02"
