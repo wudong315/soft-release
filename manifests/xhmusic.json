@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.5.8",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.8/xhmusic_installer_v1.5.8.exe",
-  "filename": "xhmusic_installer_v1.5.8.exe",
-  "sha256": "3b17c66144280bbd64b790b130b0ad123c1d98197044a6040c75b517fd49d400",
-  "size": 80648754,
-  "notes": "云盘页支持批量拉回本地；新增睡眠定时；本地音乐读同名lrc；云盘曲目解析歌手；加载更多防重入",
+  "version": "1.5.9",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.9/xhmusic_installer_v1.5.9.exe",
+  "filename": "xhmusic_installer_v1.5.9.exe",
+  "sha256": "1ecf84cd673e78cc5017771e4443c6719bc17d1e080d49e058119fc53b7e47af",
+  "size": 80656062,
+  "notes": "新增我的收藏/最近播放、歌词对齐微调；修复清空搜索回推荐、收藏列表列宽、系统关动画时列表空白",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-03"
