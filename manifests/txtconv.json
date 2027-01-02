@@ -1,11 +1,11 @@
 {
   "app": "文本格式转换器",
-  "version": "2.27",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v2.27/txtconv_installer_v2.27.exe",
-  "filename": "txtconv_installer_v2.27.exe",
-  "sha256": "a84d7d18901955a68a45b53e107ba3af496f5f821c5f63566a6514ae4feaf6e8",
-  "size": 42711205,
-  "notes": "改用三源检查更新：源1 Gitee、源2 GitHub、源3 腾讯云，按顺序自动试读到即用",
+  "version": "2.28",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v2.28/txtconv_installer_v2.28.exe",
+  "filename": "txtconv_installer_v2.28.exe",
+  "sha256": "2256fca56b5ae227bcd6c76e360dbdb246de71e7bc7fb266fcac31e59e334bca",
+  "size": 42721848,
+  "notes": "回退到两源，版本号 +1",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-02"
