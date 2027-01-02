@@ -1,12 +1,12 @@
 {
   "app": "星禾音乐",
-  "version": "1.5.6",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.6/xhmusic_installer_v1.5.6.exe",
-  "filename": "xhmusic_installer_v1.5.6.exe",
-  "sha256": "e3188af9dc5b67e3f4bffee4a662e0a7a372c01c7e7430c9177906b18bd3f182",
-  "size": 80644994,
-  "notes": "1）点「播放所选」不再把勾选清空；2）队列里上一次留下的旧链接（软件重启后凭证失效）点播时自动按歌名换新地址接着放；3）真取不到音频才跳下一首，不再连环空跳",
+  "version": "1.5.7",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.7/xhmusic_installer_v1.5.7.exe",
+  "filename": "xhmusic_installer_v1.5.7.exe",
+  "sha256": "8ccc9c5ac0ed3552a4a1f3b62680f560f77ab2af4b993115bc19cf1860618984",
+  "size": 80647809,
+  "notes": "1) 云盘页每行加勾选框，可多选批量删除（进网盘回收站）、批量加入播放列表/播放所选；2) 「播放所选」遇到取不到音频时按歌名+歌手重搜换新地址再播，队列里老版本存的记录不再 404；3) 顺手修了云盘页全选/半选与批量条文案。",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2027-01-02"
+  "published": "2027-01-03"
 }
