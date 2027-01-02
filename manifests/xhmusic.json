@@ -1,12 +1,12 @@
 {
   "app": "星禾音乐",
-  "version": "1.4.10",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.10/xhmusic_installer_v1.4.10.exe",
-  "filename": "xhmusic_installer_v1.4.10.exe",
-  "sha256": "ebc8be687dd7d89d64d977fb877e1b55f201094daea8e0627e6d81dcb2d00a4c",
-  "size": 80585717,
-  "notes": "未激活时：线上歌曲能搜、能看到结果，但点播放不出声；下载和音源包更新锁定；本地音乐（已下载 + 自己加的文件夹）照常可听。激活后全部恢复。",
+  "version": "1.5.0",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.0/xhmusic_installer_v1.5.0.exe",
+  "filename": "xhmusic_installer_v1.5.0.exe",
+  "sha256": "1e449c4dba4d5552f6a6b86a8b51417dfa3ee797bf972910cb388495ebcc789b",
+  "size": 80612229,
+  "notes": "接入阿里云盘：下载完自动传一份上云、云端歌直接听（本机边下边播缓存）、换电脑把云盘的歌拉回本地；修复点歌时误报「无法播放该曲目」（快速切歌的 AbortError 不再当故障）",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2027-01-01"
+  "published": "2027-01-02"
 }
