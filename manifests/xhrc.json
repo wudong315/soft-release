@@ -1,11 +1,11 @@
 {
   "app": "星禾日常",
-  "version": "1.7.56",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.7.56/xhrc_installer_v1.7.56.exe",
-  "filename": "xhrc_installer_v1.7.56.exe",
-  "sha256": "42ff02ba8e9764622aaeff369d54780ea279f5bc7225aa9580742cf772aaae79",
-  "size": 22317854,
-  "notes": "回退到两源，版本号 +1",
+  "version": "1.7.57",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.7.57/xhrc_installer_v1.7.57.exe",
+  "filename": "xhrc_installer_v1.7.57.exe",
+  "sha256": "b798c381fbc387d7ed94b52ec47d49cb45991b46ce45415ebab57573eefff690",
+  "size": 22320013,
+  "notes": "星禾日常 1.7.57",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-02"
