@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐（安卓）",
-  "version": "0.5.9",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.9/xhmusic_android_v0.5.9.apk",
-  "filename": "xhmusic_android_v0.5.9.apk",
-  "sha256": "1a78fc6a9c67cc133d68cbf14ea19dd1573e6e192621ad5209a27ebb5fdf63e2",
+  "version": "0.5.10",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.10/xhmusic_android_v0.5.10.apk",
+  "filename": "xhmusic_android_v0.5.10.apk",
+  "sha256": "E1D43E22F36F6B46C2DFA9DE7AA19C5FF242FCBF0982191A498194809CEB006E",
   "size": 32471420,
-  "notes": "冷启动新增开屏动画：星禾音乐片头视频（含背景乐＋启动音，人声不被压），播完渐暗淡出进入主界面；手机静音或震动时开屏不发声。",
+  "notes": "修复点歌先弹「播放失败」的误报：被下一次点歌打断时不再提示；真失败自动重试一次后才提示；同一首连点不重复加载。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-02"
