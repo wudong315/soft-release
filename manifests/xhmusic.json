@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.5.0",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.0/xhmusic_installer_v1.5.0.exe",
-  "filename": "xhmusic_installer_v1.5.0.exe",
-  "sha256": "1e449c4dba4d5552f6a6b86a8b51417dfa3ee797bf972910cb388495ebcc789b",
-  "size": 80612229,
-  "notes": "接入阿里云盘：下载完自动传一份上云、云端歌直接听（本机边下边播缓存）、换电脑把云盘的歌拉回本地；修复点歌时误报「无法播放该曲目」（快速切歌的 AbortError 不再当故障）",
+  "version": "1.5.1",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.1/xhmusic_installer_v1.5.1.exe",
+  "filename": "xhmusic_installer_v1.5.1.exe",
+  "sha256": "0660bc4b51b395e8248c82c35f989eaf261507f4d953ebf165e26a319dc13380",
+  "size": 80613830,
+  "notes": "云盘登录更省事：连接窗口里点「打开登录页」直接打开授权页，弹窗一打开就自动读剪贴板；令牌失效时不再只说一句「可能失效」，直接告诉你要重新登录拿令牌。手机版同步。",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-02"
