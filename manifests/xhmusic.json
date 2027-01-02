@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.5.4",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.4/xhmusic_installer_v1.5.4.exe",
-  "filename": "xhmusic_installer_v1.5.4.exe",
-  "sha256": "e29c78b657f70cda026c8976514459f01bab172a7f26fb27b1f4cc3c301b3b97",
-  "size": 80644991,
-  "notes": "新增「云盘」独立页签：跟本地音乐并列，云盘里的歌整页列出来，可直接听、拉回、删除；没搜歌时显示推荐（推荐新歌 / 热歌榜 / 飙升榜）",
+  "version": "1.5.5",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.5/xhmusic_installer_v1.5.5.exe",
+  "filename": "xhmusic_installer_v1.5.5.exe",
+  "sha256": "d0a01851de0f88591a84e36dd4fa32fcd47283b036d73c44f0b8be8fe272be6b",
+  "size": 80645120,
+  "notes": "1.5.5：推荐列表滚到底会自动接着加载（以前点过一次加载更多之后就不再自动加载）",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-02"
