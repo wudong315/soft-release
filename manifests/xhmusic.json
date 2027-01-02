@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.5.7",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.7/xhmusic_installer_v1.5.7.exe",
-  "filename": "xhmusic_installer_v1.5.7.exe",
-  "sha256": "8ccc9c5ac0ed3552a4a1f3b62680f560f77ab2af4b993115bc19cf1860618984",
-  "size": 80647809,
-  "notes": "1) 云盘页每行加勾选框，可多选批量删除（进网盘回收站）、批量加入播放列表/播放所选；2) 「播放所选」遇到取不到音频时按歌名+歌手重搜换新地址再播，队列里老版本存的记录不再 404；3) 顺手修了云盘页全选/半选与批量条文案。",
+  "version": "1.5.8",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.8/xhmusic_installer_v1.5.8.exe",
+  "filename": "xhmusic_installer_v1.5.8.exe",
+  "sha256": "3b17c66144280bbd64b790b130b0ad123c1d98197044a6040c75b517fd49d400",
+  "size": 80648754,
+  "notes": "云盘页支持批量拉回本地；新增睡眠定时；本地音乐读同名lrc；云盘曲目解析歌手；加载更多防重入",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-03"
