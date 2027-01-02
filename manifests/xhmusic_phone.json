@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐（安卓）",
-  "version": "0.5.19",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.19/xhmusic_android_v0.5.19.apk",
-  "filename": "xhmusic_android_v0.5.19.apk",
-  "sha256": "a8db65bba010ecb8575fb9a1ab3a2eb969d7747c07d4b1e498db08d967ddd907",
+  "version": "0.5.20",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.20/xhmusic_android_v0.5.20.apk",
+  "filename": "xhmusic_android_v0.5.20.apk",
+  "sha256": "06ca806f82ed9dbbde5113536209f3f44d91aa900f163f361bb5ffd1da8b4687",
   "size": 32491980,
-  "notes": "0.5.19 修收藏/最近播放的身份判定：同一首歌换源后取消收藏不再残留，老数据自动迁移去重",
+  "notes": "本地页工具条合并成一条（原两套并成一套）；云盘列表勾选批量操作",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-03"
