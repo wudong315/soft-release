@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐（安卓）",
-  "version": "0.5.13",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.13/xhmusic_android_v0.5.13.apk",
-  "filename": "xhmusic_android_v0.5.13.apk",
-  "sha256": "9ed7fd06527ac42fd8bbcb97af516173492e9b9d3afcdcb854f1c39021544dc0",
-  "size": 32483752,
-  "notes": "修好了「登录后云盘里的歌看不见」：连资源库盘，歌全部列出可直接播；安卓更新源改为只走源1源2",
+  "version": "0.5.14",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.14/xhmusic_android_v0.5.14.apk",
+  "filename": "xhmusic_android_v0.5.14.apk",
+  "sha256": "9e237b93fd3876b5de79f6f500d5dee840975105af2a7ad3d4b6748be2738567",
+  "size": 32483748,
+  "notes": "修好了「登录后云盘里的歌看不见」：连资源库盘，歌全部列出可直接播；标题版本号同步、安卓更新源只走源1源2",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-02"
