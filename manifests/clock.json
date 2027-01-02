@@ -1,12 +1,12 @@
 {
   "app": "桌面发光时钟",
-  "version": "1.4.12",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.12/clock_installer_v1.4.12.exe",
-  "filename": "clock_installer_v1.4.12.exe",
-  "sha256": "9a4afcd8f48ba78c8391d897303c4d79173bfccecf0f5dad068471d27895c5f6",
-  "size": 21615892,
-  "notes": "修：同一张激活码在本机原授权已到期后重复粘贴，不再假成功写入当天，改为直接拒绝并提示续期；0 天文案改为「今天到期」",
+  "version": "1.4.13",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.13/clock_installer_v1.4.13.exe",
+  "filename": "clock_installer_v1.4.13.exe",
+  "sha256": "e36ac9f3cc9e606b15b0bda2b89ea77a4ca9cd9a932393e441be117a4dd0767e",
+  "size": 21632311,
+  "notes": "改用三源检查更新：源1 Gitee、源2 GitHub、源3 腾讯云，按顺序自动试读到即用",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2026-12-11"
+  "published": "2027-01-02"
 }
