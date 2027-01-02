@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.5.9",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.9/xhmusic_installer_v1.5.9.exe",
-  "filename": "xhmusic_installer_v1.5.9.exe",
-  "sha256": "1ecf84cd673e78cc5017771e4443c6719bc17d1e080d49e058119fc53b7e47af",
-  "size": 80656062,
-  "notes": "新增我的收藏/最近播放、歌词对齐微调；修复清空搜索回推荐、收藏列表列宽、系统关动画时列表空白",
+  "version": "1.5.10",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.10/xhmusic_installer_v1.5.10.exe",
+  "filename": "xhmusic_installer_v1.5.10.exe",
+  "sha256": "dc9c6da273b328b40922195070ef6be178ea3a5fa58eddaea16dfc77e49cca43",
+  "size": 80654491,
+  "notes": "1.5.10 修收藏/最近播放的身份判定：同一首歌换源后（歌手分隔符不同）取消收藏不再残留，老数据自动迁移去重",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-03"
