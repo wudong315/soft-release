@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐",
-  "version": "1.5.10",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.10/xhmusic_installer_v1.5.10.exe",
-  "filename": "xhmusic_installer_v1.5.10.exe",
-  "sha256": "dc9c6da273b328b40922195070ef6be178ea3a5fa58eddaea16dfc77e49cca43",
-  "size": 80654491,
-  "notes": "1.5.10 修收藏/最近播放的身份判定：同一首歌换源后（歌手分隔符不同）取消收藏不再残留，老数据自动迁移去重",
+  "version": "1.5.11",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.5.11/xhmusic_installer_v1.5.11.exe",
+  "filename": "xhmusic_installer_v1.5.11.exe",
+  "sha256": "54d1a4af553d3e9a4a2861d8b1e9f95589eb3a54aca843d32e4904a5324aa1b8",
+  "size": 80668251,
+  "notes": "新增云盘回收站（删掉的歌 10 天内可还原）、桌面歌词、迷你播放器；修复迷你窗口下程序自动退出与残留白窗",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-03"
