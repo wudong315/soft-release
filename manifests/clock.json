@@ -1,11 +1,11 @@
 {
   "app": "桌面发光时钟",
-  "version": "1.4.13",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.13/clock_installer_v1.4.13.exe",
-  "filename": "clock_installer_v1.4.13.exe",
-  "sha256": "e36ac9f3cc9e606b15b0bda2b89ea77a4ca9cd9a932393e441be117a4dd0767e",
-  "size": 21632311,
-  "notes": "改用三源检查更新：源1 Gitee、源2 GitHub、源3 腾讯云，按顺序自动试读到即用",
+  "version": "1.4.14",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.4.14/clock_installer_v1.4.14.exe",
+  "filename": "clock_installer_v1.4.14.exe",
+  "sha256": "730505bd69a4fe0c2aa35fe6151442d573a023f51cd470918630615ccd501abf",
+  "size": 21632093,
+  "notes": "回退到两源，版本号 +1",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-02"
