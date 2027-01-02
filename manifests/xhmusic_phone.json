@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐（安卓）",
-  "version": "0.5.10",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.10/xhmusic_android_v0.5.10.apk",
-  "filename": "xhmusic_android_v0.5.10.apk",
-  "sha256": "E1D43E22F36F6B46C2DFA9DE7AA19C5FF242FCBF0982191A498194809CEB006E",
-  "size": 32471420,
-  "notes": "修复点歌先弹「播放失败」的误报：被下一次点歌打断时不再提示；真失败自动重试一次后才提示；同一首连点不重复加载。",
+  "version": "0.5.11",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.11/xhmusic_android_v0.5.11.apk",
+  "filename": "xhmusic_android_v0.5.11.apk",
+  "sha256": "b08267d396fcd1d005dbd7119a2a1dc257eb829f5333a6cee349f3ca97332ab9",
+  "size": 32471424,
+  "notes": "云盘连接窗改成「打开登录页」+「从剪贴板粘贴」，令牌失效直接提示重新登录",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-02"
