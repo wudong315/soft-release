@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐（安卓）",
-  "version": "0.5.15",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.15/xhmusic_phone_v0.5.15.apk",
-  "filename": "xhmusic_phone_v0.5.15.apk",
-  "sha256": "e453cdd6ee90319b0595104507f5aabad2410cd7686a3ad082a896c5e2981162",
+  "version": "0.5.16",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.16/xhmusic_android_v0.5.16.apk",
+  "filename": "xhmusic_android_v0.5.16.apk",
+  "sha256": "70350563d2e6bdc66c5cfd4179c40dbf9cbe5609a94cb4d5c619df21f18a71dc",
   "size": 32483752,
-  "notes": "1) 云盘页每行最左常态显示勾选框，点方框就勾上，不再需要先进「多选」；2) 批量条精简为「已选 N 首 · 全选 / 删除所选 / 取消」，一眼可见不用横滑，其余批量操作收进右上角「操作」抽屉；3) 删除照样二次确认（进网盘回收站）。",
+  "notes": "云盘页支持批量拉回本地；新增睡眠定时；本地音乐读同名lrc；云盘曲目解析歌手",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-03"
