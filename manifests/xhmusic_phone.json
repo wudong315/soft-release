@@ -1,11 +1,11 @@
 {
   "app": "星禾音乐（安卓）",
-  "version": "0.5.17",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.17/xhmusic_android_v0.5.17.apk",
-  "filename": "xhmusic_android_v0.5.17.apk",
-  "sha256": "5daab4b55ac4a99915d8de91ed3f9de205448c753fd13e4e1a072830685f72ce",
-  "size": 32483748,
-  "notes": "0.5.17：云盘多选操作条改为悬浮在播放条上方，勾选时列表不再整体下跳；同步修复若干细节。",
+  "version": "0.5.18",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.18/xhmusic_android_v0.5.18.apk",
+  "filename": "xhmusic_android_v0.5.18.apk",
+  "sha256": "ba91f090090991f1fa3a4330f6709dea18e32a2b055f7b92e08ede6a1fd47991",
+  "size": 32491984,
+  "notes": "新增我的收藏/最近播放、队列记忆、歌词对齐微调、软件内直接安装更新；修复取音频失败自动跳下一首、本地批量条挡列表",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-03"
