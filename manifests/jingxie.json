@@ -1,12 +1,12 @@
 {
   "app": "净卸",
-  "version": "1.1.48",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.48/jingxie_installer_v1.1.48.exe",
-  "filename": "jingxie_installer_v1.1.48.exe",
-  "sha256": "d5c7c23e9aef603dd0bb562b0de3481929ed1330439663632d51704aaa939f02",
-  "size": 15045622,
-  "notes": "改用三源检查更新：源1 Gitee、源2 GitHub、源3 腾讯云，按顺序自动试读到即用",
+  "version": "1.1.49",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.1.49/jingxie_installer_v1.1.49.exe",
+  "filename": "jingxie_installer_v1.1.49.exe",
+  "sha256": "34f0b029f76108158e9c3c0a461a9587dcd2b8ed33df9997064a9725b4e1846c",
+  "size": 15048668,
+  "notes": "回退到两源，版本号 +1",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2027-01-01"
+  "published": "2027-01-02"
 }
