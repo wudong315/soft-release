@@ -1,12 +1,12 @@
 {
   "app": "星禾音乐（安卓）",
-  "version": "0.5.3",
-  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.3/xhmusic_android_v0.5.3.apk",
-  "filename": "xhmusic_android_v0.5.3.apk",
-  "sha256": "b4ff547a1b0ffb553209d1e32be61a0f3d479e316e594b91c498435234ef5d48",
-  "size": 30567404,
-  "notes": "底栏歌名右侧新增三颗常开开关：词 / 列表循环 / 音效；播放页那排按钮已撤掉，进度条更靠下更好拖；「封面」按钮取消，有歌词自动显示歌词、没歌词自动整张封面；「词」图标去掉字改成纯霓虹音符；修复封面只显示半张的问题。",
+  "version": "0.5.9",
+  "url": "https://github.com/wudong315/soft-release/releases/download/xhmusic-android-v0.5.9/xhmusic_android_v0.5.9.apk",
+  "filename": "xhmusic_android_v0.5.9.apk",
+  "sha256": "1a78fc6a9c67cc133d68cbf14ea19dd1573e6e192621ad5209a27ebb5fdf63e2",
+  "size": 32471420,
+  "notes": "冷启动新增开屏动画：星禾音乐片头视频（含背景乐＋启动音，人声不被压），播完渐暗淡出进入主界面；手机静音或震动时开屏不发声。",
   "mandatory": false,
   "allow_downgrade": false,
-  "published": "2027-01-01"
+  "published": "2027-01-02"
 }
