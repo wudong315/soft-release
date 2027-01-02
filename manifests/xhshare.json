@@ -1,11 +1,11 @@
 {
   "app": "星禾共享",
-  "version": "0.2.63",
-  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.63/xhshare_installer_v0.2.63.exe",
-  "filename": "xhshare_installer_v0.2.63.exe",
-  "sha256": "3d101dfe04b7f6ab7cf5082be9e6074b75435ec515a86ed2bd2c3afd5f22b4d2",
-  "size": 26755998,
-  "notes": "改用三源检查更新：源1 Gitee、源2 GitHub、源3 腾讯云，按顺序自动试读到即用",
+  "version": "0.2.64",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v0.2.64/xhshare_installer_v0.2.64.exe",
+  "filename": "xhshare_installer_v0.2.64.exe",
+  "sha256": "b71bfe851b611fef10542112ad276f2f117976b275f4dd4b83222c72318dd373",
+  "size": 26759609,
+  "notes": "回退到两源，版本号 +1",
   "mandatory": false,
   "allow_downgrade": false,
   "published": "2027-01-02"
