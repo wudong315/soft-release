@@ -1,0 +1,12 @@
+{
+  "app": "星禾日常",
+  "version": "1.7.55",
+  "url": "https://github.com/wudong315/soft-release/releases/download/v1.7.55/xhrc_installer_v1.7.55.exe",
+  "filename": "xhrc_installer_v1.7.55.exe",
+  "sha256": "d94dc3387046df14ef749cbd9d7d3ece88a6410d96b4c094f72f3320678858a4",
+  "size": 22317799,
+  "notes": "改用三源检查更新：源1 Gitee、源2 GitHub、源3 腾讯云，按顺序自动试读到即用",
+  "mandatory": false,
+  "allow_downgrade": false,
+  "published": "2027-01-02"
+}
